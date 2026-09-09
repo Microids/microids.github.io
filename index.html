@@ -1,0 +1,2141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Space Syberia</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌌</text></svg>">
+<style>
+@font-face {
+    font-family: 'Anta';
+    src: url('Fonts/1997-Anta-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Amarante';
+    src: url('Fonts/1998-Amarante-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Cinzel';
+    src: url('Fonts/1999-Cinzel-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Marcellus';
+    src: url('Fonts/2000-Marcellus-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Milonga';
+    src: url('Fonts/2001-Milonga-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Acme';
+    src: url('Fonts/2002-Acme-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Josefin Sans';
+    src: url('Fonts/2003-JosefinSans-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Righteous';
+    src: url('Fonts/2004-Righteous-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'ZCOOL XiaoWei';
+    src: url('Fonts/2005-ZCOOLXiaoWei-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Share Tech';
+    src: url('Fonts/2006-ShareTech-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Finlandica Headline';
+    src: url('Fonts/2007-FinlandicaHeadline-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Aldrich';
+    src: url('Fonts/2008-Aldrich-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Jura';
+    src: url('Fonts/2009-Jura-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url('Fonts/2010-Roboto-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'PT Mono';
+    src: url('Fonts/2011-PTMono-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Ubuntu Mono';
+    src: url('Fonts/2012-UbuntuMono-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Science Gothic';
+    src: url('Fonts/2013-ScienceGothic-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Vollkorn';
+    src: url('Fonts/2014-Vollkorn-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'IM Fell Double Pica';
+    src: url('Fonts/2015-IMFellDoublePica-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Comfortaa';
+    src: url('Fonts/2016-Comfortaa-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Underdog';
+    src: url('Fonts/2017-Underdog-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Gafata';
+    src: url('Fonts/2018-Gafata-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Life Savers';
+    src: url('Fonts/2019-LifeSavers-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Anonymous Pro';
+    src: url('Fonts/2020-AnonymousPro-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Federo';
+    src: url('Fonts/2021-Federo-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Albert Sans';
+    src: url('Fonts/2022-AlbertSans-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Urbanist';
+    src: url('Fonts/2023-Urbanist-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Geist';
+    src: url('Fonts/2024-Geist-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Quantico';
+    src: url('Fonts/2025-Quantico-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Caudex';
+    src: url('Fonts/2026-Caudex-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Orbitron';
+    src: url('Fonts/Top-Orbitron-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Orbitron';
+    src: url('Fonts/Top-Orbitron-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 0 !important;
+    border-style: none !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    outline: 0 !important;
+    text-decoration: none !important;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: #000 !important;
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Gafata', sans-serif;
+}
+body.no-scroll { overflow: hidden; }
+body { display: block; }
+
+.home-screen {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #000;
+}
+
+.home-title-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background: #000;
+    padding: 20px 0 10px 0;
+    text-align: center;
+    pointer-events: none;
+}
+.home-title-wrapper h1 { pointer-events: auto; }
+
+.home-title {
+    font-family: 'Amarante', cursive;
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #ff66aa, #FFD54F, #66ccff, #aa66ff, #ff66aa);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: holographic 6s ease-in-out infinite;
+    cursor: pointer;
+    user-select: none;
+    padding: 10px 20px;
+    transition: all 0.3s;
+    display: inline-block;
+    margin: 0 auto;
+    will-change: transform, opacity;
+}
+.home-title:hover {
+    border-color: transparent !important;
+    box-shadow: none !important;
+     opacity: 0.9;
+}
+
+.home-image {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+    background: url('Images/Nostalgia-Room.webp') no-repeat center center/cover;
+    flex-shrink: 0;
+    margin-top: 80px;
+    margin-bottom: 10px;
+}
+
+.random-btn-wrapper {
+    width: 100%;
+    text-align: center;
+    padding: 20px 0 30px 0;
+    background: #000;
+    flex-shrink: 0;
+}
+
+#random-btn-static {
+    width: 85px;
+    height: auto;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    display: inline-block;
+    margin: 0 auto;
+}
+#random-btn-static img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+#random-btn-static:active { transform: scale(0.94); }
+
+.modal-static {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 100000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+.modal-static.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.modal-box-static {
+    background: rgba(26, 26, 46, 0.75);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    color: #fff;
+    padding: 30px 40px;
+    border-radius: 16px;
+    max-width: 90%;
+    text-align: center;
+    box-shadow: 0 0 20px #ff66aa, 0 0 40px #66ccff, 0 0 60px #aa66ff;
+    animation: borderGlow 3s ease-in-out infinite;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    position: relative;
+    border: 2px solid transparent !important;
+    transform: scale(0.92) translateY(20px);
+    opacity: 0;
+    transition: transform 0.4s cubic-bezier(0.34, 1.4, 0.64, 1), opacity 0.4s ease;
+    will-change: transform, opacity;
+}
+.modal-static.active .modal-box-static {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+}
+
+@keyframes borderGlow {
+    0%   { box-shadow: 0 0 20px #ff66aa, 0 0 40px #66ccff, 0 0 60px #aa66ff; }
+    33%  { box-shadow: 0 0 20px #66ccff, 0 0 40px #aa66ff, 0 0 60px #ff66aa; }
+    66%  { box-shadow: 0 0 20px #aa66ff, 0 0 40px #ff66aa, 0 0 60px #66ccff; }
+    100% { box-shadow: 0 0 20px #ff66aa, 0 0 40px #66ccff, 0 0 60px #aa66ff; }
+}
+
+.modal-box-static .close-icon {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #aaa;
+    box-shadow: none !important;
+}
+.modal-box-static .close-icon:hover { color: #fff; }
+.modal-box-static h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 26px;
+    letter-spacing: 0.1em;
+    color: #FFD54F;
+    padding: 10px 0;
+    margin: 0 auto 10px;
+    display: inline-block;
+    background: transparent !important;
+    -webkit-background-clip: unset;
+    -webkit-text-fill-color: #FFD54F;
+    animation: none;
+}
+.modal-box-static .album-name {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 15px 0;
+    color: #D6D9E0;
+}
+.modal-box-static .close-btn {
+    margin-top: 20px;
+    padding: 10px 30px;
+    background: #FFD54F;
+    color: #000;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: none !important;
+}
+.modal-box-static .close-btn:hover {
+    background: #FFAB00;
+    transform: scale(1.02);
+}
+
+@keyframes holographic {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.top-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #000;
+    z-index: 10;
+    display: none;
+    overflow: hidden;
+}
+.top-screen.active { display: block; }
+
+.poster {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #000000;
+    overflow: hidden;
+    z-index: 1;
+}
+.poster::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: opacity 0.6s ease;
+    opacity: 1;
+    z-index: -1;
+    background-image: var(--bg-image, url('Images/1997.webp'));
+}
+.poster.fade-out::before {
+    opacity: 0;
+}
+
+.back-link {
+    position: absolute;
+    top: 1%;
+    left: 1%;
+    font-family: 'Gafata', sans-serif;
+    font-size: clamp(14px, 1.8vw, 22px);
+    letter-spacing: 0.1em;
+    line-height: 1;
+    z-index: 10;
+}
+.back-link a {
+    display: inline-block;
+    padding: 4px 8px;
+    transition: all 0.3s ease;
+    color: #fff;
+}
+.back-link a:hover {
+    text-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+.bttf-icon {
+    display: inline-flex;
+    align-items: center;
+    font-size: 1em;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 0.1em;
+}
+.bttf-icon .arrow,
+.bttf-icon .bar,
+.bttf-icon .text {
+    background: linear-gradient(90deg, #FFD54F, #FFAB00, #FF6F00, #FFD54F);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: holographic 4s ease-in-out infinite;
+}
+.bttf-icon .arrow {
+    display: inline-block;
+    font-size: 1.3em;
+    transform: scaleX(-1);
+}
+.bttf-icon .bars {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 5px;
+}
+.bttf-icon .bar {
+    display: inline-block;
+    font-size: 0.5em;
+}
+.bttf-icon .text {
+    font-size: 0.8em;
+    font-weight: 700;
+}
+
+.top-container {
+    position: absolute;
+    left: 2%;
+    top: 8%;
+    width: auto;
+    max-width: 75%;
+    padding: 10px 0;
+    z-index: 5;
+    max-height: 80%;
+    padding-right: 8px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: hidden;
+}
+
+.top-title {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: clamp(20px, 2.5vw, 24px);
+    letter-spacing: 0.15em;
+    background: linear-gradient(90deg, #FFD54F, #4FC3F7, #D6D9E0);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: holographic 4s ease-in-out infinite;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+    color: transparent;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    user-select: none;
+    flex-shrink: 0;
+    transition: opacity 0.3s;
+    will-change: transform, opacity;
+}
+.top-title:hover { opacity: 0.8; }
+
+.search-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 377px;
+    margin: 0 0 2px 0;
+    padding: 2px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    transition: border-color 0.3s;
+    flex-shrink: 0;
+    align-self: flex-start;
+}
+.search-container:focus-within {
+    border-bottom-color: rgba(255,213,79,0.4);
+}
+.search-icon {
+    color: rgba(255,255,255,0.15);
+    font-size: 16px;
+    margin-right: 6px;
+    user-select: none;
+    flex-shrink: 0;
+}
+#searchInput {
+    background: transparent;
+    border: none;
+    color: rgba(255,255,255,0.7);
+    font-family: 'Gafata', sans-serif;
+    font-size: clamp(13px, 1.2vw, 16px);
+    padding: 4px 0;
+    width: 100%;
+    outline: none;
+    min-width: 80px;
+}
+#searchInput::placeholder {
+    color: rgba(255,255,255,0.15);
+    font-style: italic;
+}
+#searchClear {
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.25);
+    font-size: 18px;
+    cursor: pointer;
+    padding: 0 4px;
+    display: none;
+    flex-shrink: 0;
+}
+#searchClear:hover {
+    color: #fff;
+}
+
+.tabs-wrapper {
+    width: 377px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255,255,255,0.15) transparent;
+    display: none;
+    flex-shrink: 0;
+}
+.tabs-wrapper::-webkit-scrollbar { height: 3px; }
+.tabs-wrapper::-webkit-scrollbar-track { background: transparent; }
+.tabs-wrapper::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); border-radius: 10px; }
+.tabs-list {
+    display: flex;
+    gap: 6px;
+    flex-wrap: nowrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.tab-button {
+    flex: 0 0 auto;
+    font-family: 'Gafata', sans-serif;
+    font-size: clamp(13px, 1.2vw, 16px);
+    padding: 4px 12px;
+    cursor: pointer;
+    background: transparent !important;
+    color: rgba(255,255,255,0.5);
+    border-radius: 16px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    border: 1px solid transparent !important;
+    user-select: none;
+}
+.tab-button:hover {
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+}
+.tab-button.active {
+    background: transparent !important;
+    color: #FFD54F;
+    border-color: #FFD54F !important;
+    text-shadow: 0 0 20px rgba(255,213,79,0.4);
+}
+.tab-button:focus-visible {
+    outline: 2px solid #4FC3F7;
+    outline-offset: 2px;
+}
+
+.panel-wrapper {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    transition: opacity 0.3s ease;
+    display: none;
+}
+.panel-wrapper.fade { opacity: 0; }
+.panel-wrapper.hidden { display: none; }
+.panel-wrapper::-webkit-scrollbar { width: 4px; }
+.panel-wrapper::-webkit-scrollbar-track { background: transparent; }
+.panel-wrapper::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.25); border-radius: 10px; }
+.panel-wrapper::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.4); }
+.panel-wrapper { scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.25) transparent; }
+
+.tabs-wrapper.visible,
+.panel-wrapper.visible { display: block; }
+
+.top-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.top-list li {
+    background: transparent;
+    padding: 7px 12px 2px 6px;
+    line-height: 1.9;
+    font-size: var(--font-size, clamp(12px, 1.2vw, 18px));
+    font-family: var(--font-family, 'Gafata', sans-serif);
+    transition: all 0.3s ease;
+    width: auto;
+    display: inline-block;
+}
+.top-list li:last-child { border-bottom: none !important; }
+.top-list li:hover { background: rgba(100,180,255,0.1); }
+.top-list .num {
+    display: inline-block;
+    width: 30px;
+    white-space: nowrap;
+    font-weight: var(--num-weight, 400);
+    color: var(--num-color, #FFD54F) !important;
+    text-shadow: 0 0 10px rgba(255,213,79,0.6), 0 0 20px rgba(255,193,7,0.4), 0 0 30px rgba(255,160,0,0.2);
+}
+.top-list .artist {
+    font-weight: var(--artist-weight, normal);
+    color: var(--artist-color, #4FC3F7) !important;
+    text-shadow: 0 0 10px var(--artist-color, #4FC3F7), 0 0 20px #0288D1, 0 0 30px #01579B;
+}
+.top-list .sep {
+    color: #888 !important;
+    text-shadow: none !important;
+    font-weight: normal;
+    margin: 0 4px;
+}
+.top-list .album {
+    font-weight: var(--album-weight, normal);
+    color: var(--album-color, #D6D9E0) !important;
+    text-shadow: 0 0 20px var(--album-color, #D6D9E0), 0 0 40px #A8A9AD, 0 0 80px #7A828C;
+}
+.section-label {
+    font-size: clamp(16px, 1.8vw, 24px);
+    letter-spacing: 0.2em;
+    color: var(--album-color, #C8D8E8) !important;
+    padding: 4px 12px;
+    background: rgba(255,255,255,0.02);
+    font-weight: normal;
+    text-align: left;
+    margin: 0;
+    display: inline-block;
+    width: auto;
+    font-family: var(--font-family, 'Gafata', sans-serif);
+    margin-top: 20px !important;
+    border-bottom: 1px solid rgba(255,215,0,0.3) !important;
+}
+.section-item { font-family: var(--font-family, 'Gafata', sans-serif); }
+.section-item:last-of-type { margin-bottom: 8px; }
+.extended-item .num { width: 34px; }
+
+@keyframes highlightPulse {
+    0% { background: rgba(255,213,79,0); box-shadow: 0 0 0 transparent; }
+    30% { background: rgba(255,213,79,0.25); box-shadow: 0 0 30px rgba(255,213,79,0.6); }
+    70% { background: rgba(255,213,79,0.15); box-shadow: 0 0 20px rgba(255,213,79,0.3); }
+    100% { background: rgba(255,213,79,0); box-shadow: 0 0 0 transparent; }
+}
+.top-list li.highlight {
+    animation: highlightPulse 2s ease 3;
+    border-radius: 4px;
+    padding-left: 10px;
+    margin-left: -4px;
+}
+
+@media (max-width: 768px) {
+    .home-title { font-size: 18px; padding: 8px 16px; }
+    .home-image { min-height: calc(100vh - 70px); margin-top: 70px; }
+    .top-container { left: 3%; top: 4%; max-width: 90%; max-height: 80%; padding-right: 6px; }
+    .top-list li { padding: 3px 6px; font-size: 12px; }
+    .back-link { font-size: 12px; top: 1%; left: 2%; }
+    .tab-button { font-size: 11px; padding: 3px 8px; }
+    .modal-box-static { padding: 20px; }
+    .modal-box-static h2 { font-size: 20px; }
+    .modal-box-static .album-name { font-size: 20px; }
+    .search-container { max-width: 100%; }
+}
+@media (min-width: 1920px) {
+    .top-container { max-width: 60%; left: 20%; }
+    .top-list li { font-size: clamp(16px, 1.4vw, 22px); padding: 10px 16px 4px 10px; }
+    .top-title { font-size: clamp(28px, 2.5vw, 36px); }
+    .back-link { font-size: clamp(18px, 1.8vw, 28px); }
+}
+</style>
+</head>
+<body>
+
+<div class="home-screen" id="homeScreen">
+    <div class="home-title-wrapper">
+        <h1 class="home-title" id="homeTitle">Cosmic Keys to My Creations and Times</h1>
+    </div>
+    <div class="home-image" id="homeImage"></div>
+    <div class="random-btn-wrapper">
+        <img id="random-btn-static" src="Flux_Capacitor/85x100.gif" alt="Random album" title="1.21 Gigawatts">
+    </div>
+</div>
+
+<div class="modal-static" id="modalStatic">
+    <div class="modal-box-static">
+        <span class="close-icon" id="closeStatic">×</span>
+        <h2>⚡🚗🕰️ 1.21 Gigawatts</h2>
+        <div class="album-name" id="albumStatic"></div>
+    </div>
+</div>
+
+<div class="top-screen" id="topScreen">
+    <div class="poster" id="poster">
+        <div class="back-link">
+            <a href="#" id="backHomeLink">
+                <span class="bttf-icon">
+                    <span class="arrow">➧</span>
+                    <span class="bars">
+                        <span class="bar">▐</span>
+                        <span class="bar">▐</span>
+                        <span class="bar">▐</span>
+                        <span class="bar">▐</span>
+                    </span>
+                    <span class="text">Back In Time</span>
+                </span>
+            </a>
+        </div>
+        <div class="top-container" id="topContainer">
+            <h1 class="top-title" id="topTitle">Top</h1>
+
+            <div class="search-container" id="searchContainer">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Поиск исполнителя или альбома..." autocomplete="off">
+                <button id="searchClear" aria-label="Очистить">✕</button>
+            </div>
+
+            <div class="tabs-wrapper" id="tabsWrapper">
+                <ul class="tabs-list" id="tabsList"></ul>
+            </div>
+            <div class="panel-wrapper" id="panelWrapper">
+                <ol class="top-list" id="listContent"></ol>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+const data = {
+  1997: [
+    { num: "1.", artist: "Guano Apes", album: "Proud Like A God" },
+    { num: "2.", artist: "Incubus", album: "S.C.I.E.N.C.E." },
+    { num: "3.", artist: "Radiohead", album: "OK Computer" },
+    { num: "4.", artist: "Oasis", album: "Be Here Now" },
+    { num: "5.", artist: "Foo Fighters", album: "The Colour and the Shape" },
+    { num: "6.", artist: "Genesis", album: "...Calling All Stations..." },
+    { num: "7.", artist: "HIM", album: "Greatest Lovesongs Vol. 666" },
+    { num: "8.", artist: "Mogwai", album: "Young Team" },
+    { num: "9.", artist: "Strapping Young Lad", album: "City" },
+    { num: "10.", artist: "616 Undone", album: "Love Lies Bleeding" },
+    { num: "11.", artist: "Love Spit Love", album: "Trysome Eatone" },
+    { num: "12.", artist: "The Verve", album: "Urban Hymns" },
+    { num: "13.", artist: "U2", album: "Pop" },
+    { num: "14.", artist: "Hydroplane", album: "Hydroplane" },
+    { num: "15.", artist: "Depeche Mode", album: "Ultra" },
+    { num: "16.", artist: "The Prodigy", album: "The Fat of The Land" },
+    { num: "17.", artist: "New Day Rising", album: "Memoirs of Cynicism" },
+    { num: "18.", artist: "Stratovarius", album: "Visions" },
+    { num: "19.", artist: "Björk", album: "Homogenic" },
+    { num: "19.", artist: "The Softies", album: "Winter Pageant" },
+    { num: "20.", artist: "The Ataris", album: "Anywhere But Here" },
+    { num: "00.", artist: "Thy Serpent", album: "Lords of Twilight" },
+    { isExtended: true, num: "21.", artist: "Econoline Crush", album: "The Devil You Know" },
+    { isExtended: true, num: "22.", artist: "Third Eye Blind", album: "Third Eye Blind" },
+    { isExtended: true, num: "23.", artist: "Mew", album: "A Triumph for Man" },
+    { isExtended: true, num: "24.", artist: "Black Lab", album: "Your Body Above Me" },
+    { isExtended: true, num: "25.", artist: "Biosphere", album: "Substrata" },
+    { isEp: true, artist: "Mudvayne", album: "Kill, I Oughtta" },
+    { isEp: true, artist: "41 Down", album: "41 Down" },
+    { isEp: true, artist: "Superheist", album: "Chrome Matrix" }
+  ],
+  1998: [
+    { num: "1.", artist: "Methane", album: "Methane" },
+    { num: "2.", artist: "Spineshank", album: "Strictly Diesel" },
+    { num: "3.", artist: "Headplate", album: "Sleepy" },
+    { num: "4.", artist: "Taproot", album: "...Something More Than Nothing" },
+    { num: "5.", artist: "Katatonia", album: "Discouraged Ones" },
+    { num: "6.", artist: "Godsmack", album: "Godsmack" },
+    { num: "7.", artist: "Massive Attack", album: "Mezzanine" },
+    { num: "8.", artist: "The Smashing Pumpkins", album: "Adore" },
+    { num: "9.", artist: "Placebo", album: "Without You I'm Nothing" },
+    { num: "10.", artist: "Goo Goo Dolls", album: "Dizzy Up the Girl" },
+    { num: "11.", artist: "Fuel", album: "Sunburn" },
+    { num: "12.", artist: "Mercury Rev", album: "Deserter's Songs" },
+    { num: "13.", artist: "Cold", album: "Cold" },
+    { num: "14.", artist: "Experiment Zero", album: "Meltdown" },
+    { num: "15.", artist: "Orgy", album: "Candyass" },
+    { num: "16.", artist: "Covenant", album: "Nexus Polaris" },
+    { num: "17.", artist: "Fear Factory", album: "Obsolete" },
+    { num: "18.", artist: "Grone", album: "Chucklepatch" },
+    { num: "19.", artist: "The Cardigans", album: "Gran Turismo" },
+    { num: "19.", artist: "Garbage", album: "Version 2.0" },
+    { num: "20.", artist: "The Offspring", album: "Americana" },
+    { num: "00.", artist: "Legenda", album: "Eclipse" },
+    { isExtended: true, num: "21.", artist: "Marilyn Manson", album: "Mechanical Animals" },
+    { isExtended: true, num: "22.", artist: "Ultraspank", album: "Ultraspank" },
+    { isExtended: true, num: "23.", artist: "Creepy Crawl", album: "Cow Killer Wasp" },
+    { isExtended: true, num: "24.", artist: "Vast", album: "Visual Audio Sensory Theater" },
+    { isExtended: true, num: "25.", artist: "Empty Chamber", album: "Coincidence or Conspiracy?" },
+    { isEp: true, artist: "Shun", album: "Promising" },
+    { isEp: true, artist: "Blind", album: "Surreal" },
+    { isEp: true, artist: "Juice", album: "Beauté" }
+  ],
+  1999: [
+    { num: "1.", artist: "40 Below Summer", album: "Side Show Freaks" },
+    { num: "2.", artist: "Sigur Rós", album: "Ágætis byrjun" },
+    { num: "3.", artist: "Anathema", album: "Judgement" },
+    { num: "4.", artist: "Foo Fighters", album: "There Is Nothing Left to Lose" },
+    { num: "5.", artist: "Limp Bizkit", album: "Significant Other" },
+    { num: "6.", artist: "Staind", album: "Dysfunction" },
+    { num: "7.", artist: "Incubus", album: "Make Yourself" },
+    { num: "8.", artist: "Filter", album: "Title of Record" },
+    { num: "9.", artist: "Bush", album: "The Science of Things" },
+    { num: "10.", artist: "American Football", album: "American Football" },
+    { num: "11.", artist: "Jimmy Eat World", album: "Clarity" },
+    { num: "12.", artist: "Inkling", album: "Minute" },
+    { num: "13.", artist: "Children of Bodom", album: "Hatebreeder" },
+    { num: "14.", artist: "Boredline", album: "July" },
+    { num: "15.", artist: "In Flames", album: "Colony" },
+    { num: "16.", artist: "Silverchair", album: "Neon Ballroom" },
+    { num: "17.", artist: "Red Hot Chili Peppers", album: "Californication" },
+    { num: "18.", artist: "Moby", album: "Play" },
+    { num: "19.", artist: "Dido", album: "No Angel" },
+    { num: "19.", artist: "Kitty Craft", album: "Beats and Breaks from the Flower Patch" },
+    { num: "20.", artist: "blink-182", album: "Enema of the State" },
+    { num: "00.", artist: "Jääportit", album: "Kauan koskematon" },
+    { isExtended: true, num: "21.", artist: "Blur", album: "13" },
+    { isExtended: true, num: "22.", artist: "Pleymo", album: "Keçkispasse?" },
+    { isExtended: true, num: "23.", artist: "Supersoul", album: "Bloom" },
+    { isExtended: true, num: "24.", artist: "K-Again", album: "Fake Friends" },
+    { isExtended: true, num: "25.", artist: "Immortal", album: "At the Heart of Winter" },
+    { isEp: true, artist: "Flynet", album: "Flynet" },
+    { isEp: true, artist: "Swift", album: "Thoughts Are Thought" },
+    { isEp: true, artist: "Surge", album: "The Post-Confrontation Bullshit Powertrip" }
+  ],
+  2000: [
+    { num: "1.", artist: "Mudvayne", album: "L.D. 50" },
+    { num: "2.", artist: "Seeded Crown", album: "Please Remain Seeded" },
+    { num: "3.", artist: "Taproot", album: "Gift" },
+    { num: "4.", artist: "Headplate", album: "Bullsized" },
+    { num: "5.", artist: "Flashpoint", album: "On the Verge..." },
+    { num: "6.", artist: "Ultraspank", album: "Progress" },
+    { num: "7.", artist: "Zyon", album: "The Wishing Star" },
+    { num: "8.", artist: "Finger Eleven", album: "The Greyest of Blue Skies" },
+    { num: "9.", artist: "Linkin Park", album: "Hybrid Theory" },
+    { num: "10.", artist: "Limp Bizkit", album: "Chocolate Starfish and the Hot Dog Flavored Water" },
+    { num: "11.", artist: "Papa Roach", album: "Infest" },
+    { num: "12.", artist: "Coldplay", album: "Parachutes" },
+    { num: "13.", artist: "Cold", album: "13 Ways to Bleed on Stage" },
+    { num: "14.", artist: "Shortie", album: "Watching You Drown" },
+    { num: "15.", artist: "Nothingface", album: "Violence" },
+    { num: "16.", artist: "Glassjaw", album: "Everything You Ever Wanted to Know About Silence" },
+    { num: "17.", artist: "Skycamefalling", album: "10.21" },
+    { num: "18.", artist: "Killswitch Engage", album: "Killswitch Engage" },
+    { num: "19.", artist: "Goldfrapp", album: "Felt Mountain" },
+    { num: "19.", artist: "Broadcast", album: "The Noise Made by People" },
+    { num: "20.", artist: "New Found Glory", album: "New Found Glory" },
+    { num: "00.", artist: "Shape of Despair", album: "Shades Of..." },
+    { isExtended: true, num: "21.", artist: "At Will", album: "I Put the Me in Mess" },
+    { isExtended: true, num: "22.", artist: "Fuel", album: "Something Like Human" },
+    { isExtended: true, num: "23.", artist: "Spineshank", album: "The Height of Callousness" },
+    { isExtended: true, num: "24.", artist: "Relative Ash", album: "Our Time With You..." },
+    { isExtended: true, num: "25.", artist: "Full Devil Jacket", album: "Full Devil Jacket" },
+    { isEp: true, artist: "Disrup", album: "Disrup" },
+    { isEp: true, artist: "Spiritfall", album: "My Reason" },
+    { isEp: true, artist: "Killpretty", album: "You Might Be Better Off With Someone Else, I Will Never" }
+  ],
+  2001: [
+    { num: "1.", artist: "Kilkus", album: "The Pattern of Self Design" },
+    { num: "2.", artist: "Endo", album: "Evolve" },
+    { num: "3.", artist: "Adema", album: "Adema" },
+    { num: "4.", artist: "40 Below Summer", album: "Invitation to the Dance" },
+    { num: "5.", artist: "LeFT", album: "My Disease" },
+    { num: "6.", artist: "Flaw", album: "Through the Eyes" },
+    { num: "7.", artist: "Onesidezero", album: "Is This Room Getting Smaller" },
+    { num: "8.", artist: "Mod Flanders Conspiracy", album: "The American Deaf Kids Anthem" },
+    { num: "9.", artist: "Fear the Clown", album: "Within" },
+    { num: "10.", artist: "Staind", album: "Break the Cycle" },
+    { num: "11.", artist: "P.O.D.", album: "Satellite" },
+    { num: "12.", artist: "Crossbreed", album: "Synthetic Division" },
+    { num: "13.", artist: "Muse", album: "Origin of Symmetry" },
+    { num: "14.", artist: "Ünloco", album: "Healing" },
+    { num: "15.", artist: "Drowning Pool", album: "Sinner" },
+    { num: "16.", artist: "Lifer", album: "Lifer" },
+    { num: "17.", artist: "Ill Niño", album: "Revolution / Revolución" },
+    { num: "18.", artist: "Puddle of Mudd", album: "Come Clean" },
+    { num: "19.", artist: "Mira", album: "Apart" },
+    { num: "19.", artist: "Jasmine Star", album: "Jasmine Star" },
+    { num: "20.", artist: "Alkaline Trio", album: "From Here to Infirmary" },
+    { num: "00.", artist: "Finntroll", album: "Jaktens Tid" },
+    { isExtended: true, num: "21.", artist: "Abandoned Pools", album: "Humanistic" },
+    { isExtended: true, num: "22.", artist: "Hoobastank", album: "Hoobastank" },
+    { isExtended: true, num: "23.", artist: "Emil Bulls", album: "Angel Delivery Service" },
+    { isExtended: true, num: "24.", artist: "[minus.driver]", album: "Structure of Simplicity" },
+    { isExtended: true, num: "25.", artist: "Breaking Point", album: "Coming of Age" },
+    { isEp: true, artist: "Lower", album: "Into Your Own" },
+    { isEp: true, artist: "Stained Red", album: "New" },
+    { isEp: true, artist: "Nervepitch", album: "...How We Change" }
+  ],
+  2002: [
+    { num: "1.", artist: "Stepa", album: "Stepa" },
+    { num: "2.", artist: "Trust Company", album: "The Lonely Position of Neutral" },
+    { num: "3.", artist: "Fallen To", album: "The Mark" },
+    { num: "4.", artist: "Five Pointe O", album: "Untitled" },
+    { num: "5.", artist: "Switched", album: "Subject to Change" },
+    { num: "6.", artist: "Blindspott", album: "Blindspott" },
+    { num: "7.", artist: "Helio", album: "...Until I Wake Up Bleeding..." },
+    { num: "8.", artist: "Dredg", album: "El Cielo" },
+    { num: "9.", artist: "The Blank Theory", album: "Beyond the Calm of the Corridor" },
+    { num: "10.", artist: "N.U.M.B.", album: "The Art of Changing Silence..." },
+    { num: "11.", artist: "Pulse Ultra", album: "Headspace" },
+    { num: "12.", artist: "Blindside", album: "Silence" },
+    { num: "13.", artist: "Pleymo", album: "Episode 2 Medecine Cake" },
+    { num: "14.", artist: "Dry Cell", album: "Disconnected" },
+    { num: "15.", artist: "The Used", album: "The Used" },
+    { num: "16.", artist: "Stutterfly", album: "Broken in Pieces" },
+    { num: "17.", artist: "Epidemic", album: "Epidemic" },
+    { num: "18.", artist: "Crazy Town", album: "Darkhorse" },
+    { num: "19.", artist: "Avril Lavigne", album: "Let Go" },
+    { num: "19.", artist: "Autumn's Gray Solace", album: "Within the Depths of a Darkened Forest" },
+    { num: "20.", artist: "Simple Plan", album: "No Pads, No Helmets...Just Balls" },
+    { num: "00.", artist: "Sentenced", album: "The Cold White Light" },
+    { isExtended: true, num: "21.", artist: "Design19", album: "Trigger" },
+    { isExtended: true, num: "22.", artist: "Breaking Benjamin", album: "Saturate" },
+    { isExtended: true, num: "23.", artist: "Finch", album: "What It Is To Burn" },
+    { isExtended: true, num: "24.", artist: "Course of Nature", album: "Superkala" },
+    { isExtended: true, num: "25.", artist: "Porcupine Tree", album: "In Absentia" },
+    { isEp: true, artist: "Cell", album: "Demos" },
+    { isEp: true, artist: "Kodeen", album: "Anemic / Silence" },
+    { isEp: true, artist: "Knout", album: "Knout" }
+  ],
+  2003: [
+    { num: "1.", artist: "22 Even", album: "Alexithymia" },
+    { num: "2.", artist: "Descended", album: "Harmonic Dissonance" },
+    { num: "3.", artist: "Gilt The Lily", album: "Pollinia" },
+    { num: "4.", artist: "40 Below Summer", album: "The Mourning After" },
+    { num: "5.", artist: "Twisted Method", album: "Escape From Cape Coma" },
+    { num: "6.", artist: "The Butterfly Effect", album: "Begins Here" },
+    { num: "7.", artist: "Godsmack", album: "Faceless" },
+    { num: "8.", artist: "Static-X", album: "Shadow Zone" },
+    { num: "9.", artist: "Professional Murder Music", album: "Looking Through" },
+    { num: "10.", artist: "Presence", album: "Rise" },
+    { num: "11.", artist: "Red With Envy", album: "Better Off Red" },
+    { num: "12.", artist: "Linkin Park", album: "Meteora" },
+    { num: "13.", artist: "Cold", album: "Year of the Spider" },
+    { num: "14.", artist: "Brand New", album: "Deja Entendu" },
+    { num: "15.", artist: "Depswa", album: "Two Angels and a Dream" },
+    { num: "16.", artist: "Story of the Year", album: "Page Avenue" },
+    { num: "17.", artist: "Fuel", album: "Natural Selection" },
+    { num: "18.", artist: "Thousand Foot Krutch", album: "Phenomenon" },
+    { num: "19.", artist: "Evanescence", album: "Fallen" },
+    { num: "19.", artist: "Virginia Astley", album: "From Gardens Where We Feel Secure (1983) [Reissue]" },
+    { num: "20.", artist: "Yellowcard", album: "Ocean Avenue" },
+    { num: "00.", artist: "Swallow the Sun", album: "The Morning Never Came" },
+    { isExtended: true, num: "21.", artist: "HIM", album: "Love Metal" },
+    { isExtended: true, num: "22.", artist: "The Rasmus", album: "Dead Letters" },
+    { isExtended: true, num: "23.", artist: "Revis", album: "Places For Breathing" },
+    { isExtended: true, num: "24.", artist: "Magnet", album: "On Your Side" },
+    { isExtended: true, num: "25.", artist: "Motograter", album: "Motograter" },
+    { isExtended: true, num: "26.", artist: "Fingertight", album: "In the Name of Progress" },
+    { isExtended: true, num: "27.", artist: "Gun Dog", album: "Humanity" },
+    { isExtended: true, num: "28.", artist: "Wurkt", album: "Better in Two Weeks" },
+    { isExtended: true, num: "29.", artist: "Mew", album: "Frengers" },
+    { isExtended: true, num: "30.", artist: "Opeth", album: "Damnation" },
+    { isExtended: true, num: "00.", artist: "Korpiklaani", album: "Spirit of The Forest" },
+    { isEp: true, artist: "The Brainchiggers", album: "Drama" },
+    { isEp: true, artist: "Hyphema", album: "Winter" },
+    { isEp: true, artist: "zerotheory", album: "Zero Theory" },
+    { isEp: true, artist: "Prefix", album: "Prefix" },
+    { isEp: true, artist: "Porcelain Fishbowl", album: "Mending" }
+  ],
+  2004: [
+    { num: "1.", artist: "Singlethreat", album: "The Loudest Part of Silence" },
+    { num: "2.", artist: "Edgewater", album: "South of Sideways" },
+    { num: "3.", artist: "Flaw", album: "Endangered Species" },
+    { num: "4.", artist: "Earshot", album: "Two" },
+    { num: "5.", artist: "Strata", album: "Strata" },
+    { num: "6.", artist: "Atomship", album: "The Crash of '47" },
+    { num: "7.", artist: "Dry Kill Logic", album: "The Dead and Dreaming" },
+    { num: "8.", artist: "Staple", album: "Staple" },
+    { num: "9.", artist: "Nonpoint", album: "Recoil" },
+    { num: "10.", artist: "Suburban Tribe", album: "Manimal" },
+    { num: "11.", artist: "16Stitch", album: "Beautiful Angelic Parasite" },
+    { num: "12.", artist: "Moments in Grace", album: "Moonlight Survived" },
+    { num: "13.", artist: "Seven:42", album: "InThisDay" },
+    { num: "14.", artist: "Pillar", album: "Where Do We Go From Here" },
+    { num: "15.", artist: "Entwine", album: "Dieversity" },
+    { num: "16.", artist: "Seether", album: "Disclaimer II" },
+    { num: "17.", artist: "Eighteen Visions", album: "Obsession" },
+    { num: "18.", artist: "Icon & the Black Roses", album: "Icon & the Black Roses" },
+    { num: "19.", artist: "Tacoma Radar", album: "No One Waved Goodbye" },
+    { num: "19.", artist: "All About Eve", album: "All About Eve (1988) [Reissue]" },
+    { num: "20.", artist: "Green Day", album: "American Idiot" },
+    { num: "00.", artist: "Wintersun", album: "Wintersun" },
+    { isExtended: true, num: "21.", artist: "Codeseven", album: "Dancing Echoes / Dead Sounds" },
+    { isExtended: true, num: "22.", artist: "Broken", album: "Haoma" },
+    { isExtended: true, num: "23.", artist: "Submersed", album: "In Due Time" },
+    { isExtended: true, num: "24.", artist: "Negative", album: "Sweet & Deceitful" },
+    { isExtended: true, num: "25.", artist: "Stara Zagora", album: "Stara Zagora" },
+    { isEp: true, artist: "Unsaid", album: "Let You In" },
+    { isEp: true, artist: "Dystalis", album: "Recite The Tragedy" },
+    { isEp: true, artist: "numb", album: "Highschool Sweetheart" }
+  ],
+  2005: [
+    { num: "1.", artist: "CrowneVict", album: "A Method to Feel Alive" },
+    { num: "2.", artist: "Tempernoi", album: "Between Thieves" },
+    { num: "3.", artist: "Index Case", album: "Index Case" },
+    { num: "4.", artist: "Scars of Life", album: "What We Reflect" },
+    { num: "5.", artist: "Trust Company", album: "True Parallels" },
+    { num: "6.", artist: "Allele", album: "Point of Origin" },
+    { num: "7.", artist: "Burn Season", album: "Burn Season" },
+    { num: "8.", artist: "Folder", album: "Right Things" },
+    { num: "9.", artist: "Hard Eight", album: "Ultraviolet" },
+    { num: "10.", artist: "Theory of a Deadman", album: "Gasoline" },
+    { num: "11.", artist: "Element Eighty", album: "The Bear" },
+    { num: "12.", artist: "Silverstein", album: "Discovering the Waterfront" },
+    { num: "13.", artist: "Cold", album: "A Different Kind of Pain" },
+    { num: "14.", artist: "Disturbed", album: "Ten Thousand Fists" },
+    { num: "15.", artist: "Poets of the Fall", album: "Signs of Life" },
+    { num: "16.", artist: "Thrice", album: "Vheissu" },
+    { num: "17.", artist: "Rhenium", album: "Birth of A Century" },
+    { num: "18.", artist: "Circa Survive", album: "Juturna" },
+    { num: "19.", artist: "Paavoharju", album: "Yhä hämärää" },
+    { num: "19.", artist: "Stina Nordenstam", album: "Memories of a Colour (1991) [Reissue]" },
+    { num: "20.", artist: "Fall Out Boy", album: "From Under the Cork Tree" },
+    { num: "00.", artist: "Mors Principium Est", album: "The Unborn" },
+    { isExtended: true, num: "21.", artist: "Gorillaz", album: "Demon Days" },
+    { isExtended: true, num: "22.", artist: "Karnivool", album: "Themata" },
+    { isExtended: true, num: "23.", artist: "esOterica", album: "The Fool" },
+    { isExtended: true, num: "24.", artist: "Black Star Morning", album: "All Rise" },
+    { isExtended: true, num: "25.", artist: "The7Method", album: "Roses Like Razorblades" },
+    { isEp: true, artist: "Synj", album: "Reaching Out" },
+    { isEp: true, artist: "DieKotic", album: "KrystalEyes" },
+    { isEp: true, artist: "Staija", album: "A New Energy / Show Yourself" }
+  ],
+  2006: [
+    { num: "1.", artist: "Twin Method", album: "The Volume of Self" },
+    { num: "2.", artist: "My Chemical Romance", album: "The Black Parade" },
+    { num: "3.", artist: "AFI", album: "Decemberunderground" },
+    { num: "4.", artist: "Sydonia", album: "Given to Destroyers" },
+    { num: "5.", artist: "Clenchfist", album: "Twenty Twelve" },
+    { num: "6.", artist: "Osian", album: "The Slow Fade of Loving Things" },
+    { num: "7.", artist: "Endrone", album: "The Sins Within" },
+    { num: "8.", artist: "Adjacent to Nothing", album: "Adjacent to Nothing" },
+    { num: "9.", artist: "Mindrite", album: "Razing the Sun" },
+    { num: "10.", artist: "Bleak", album: "Burns Inside" },
+    { num: "11.", artist: "Red", album: "End of Silence" },
+    { num: "12.", artist: "Breaking Benjamin", album: "Phobia" },
+    { num: "13.", artist: "40 Below Summer", album: "The Last Dance" },
+    { num: "14.", artist: "Skillet", album: "Comatose" },
+    { num: "15.", artist: "Three Days Grace", album: "One-X" },
+    { num: "16.", artist: "O.A.T.H.", album: "Dying to Live" },
+    { num: "17.", artist: "Dead Poetic", album: "Vices" },
+    { num: "18.", artist: "Media Lab", album: "Bleeding Memory" },
+    { num: "19.", artist: "Curve", album: "Doppelgänger (1992) [Reissue]" },
+    { num: "19.", artist: "Elizabeth Fraser", album: "The Moon and the Melodies (1986) [Reissue]" },
+    { num: "20.", artist: "Goodnight Nurse", album: "Always and Never" },
+    { num: "00.", artist: "Amorphis", album: "Eclipse" },
+    { isExtended: true, num: "21.", artist: "End of You", album: "Unreal" },
+    { isExtended: true, num: "22.", artist: "Prospect Hill", album: "Out of the Ashes" },
+    { isExtended: true, num: "23.", artist: "Katatonia", album: "The Great Cold Distance" },
+    { isExtended: true, num: "24.", artist: "Another Sight", album: "The Answer" },
+    { isExtended: true, num: "25.", artist: "Lingua", album: "The Smell of A Life That Could Have Been" },
+    { isEp: true, artist: "Drowning Me", album: "November Story" },
+    { isEp: true, artist: "Loyal Enemy", album: "Loyal Enemy" },
+    { isEp: true, artist: "Twice Removed", album: "Twice Removed" }
+  ],
+  2007: [
+    { num: "1.", artist: "Etched in Red", album: "Dylate" },
+    { num: "2.", artist: "Digital Summer", album: "Cause and Effect" },
+    { num: "3.", artist: "Signs of Betrayal", album: "Distortia" },
+    { num: "4.", artist: "Evans Blue", album: "The Melody and the Energetic Nature of Volume" },
+    { num: "5.", artist: "55 Escape", album: "Closing In" },
+    { num: "6.", artist: "Silent", album: "Five a.m." },
+    { num: "7.", artist: "Fair to Midland", album: "Fables From a Mayfly: What I Tell You Three Times Is True" },
+    { num: "8.", artist: "Uriah", album: "Letters in Blood" },
+    { num: "9.", artist: "Major Label", album: "...And the Machines Will Never Wake Us" },
+    { num: "10.", artist: "Neverset", album: "Behind Every Door" },
+    { num: "11.", artist: "Amplexus", album: "Deus ex Machina" },
+    { num: "12.", artist: "Citizen Rising", album: "Who, Among The Angels" },
+    { num: "13.", artist: "Drenalin", album: "Drenalin" },
+    { num: "14.", artist: "ShamRain", album: "Goodbye To All That" },
+    { num: "15.", artist: "Broken Iris", album: "The Eyes of Tomorrow" },
+    { num: "16.", artist: "A Farewell Fire", album: "Burden of The Blame" },
+    { num: "17.", artist: "Fightstar", album: "One Day Son, This Will All Be Yours" },
+    { num: "18.", artist: "Chiodos", album: "Bone Palace Ballet" },
+    { num: "19.", artist: "The Birthday Massacre", album: "Walking With Strangers" },
+    { num: "19.", artist: "Love Spirals Downwards", album: "Ardor (1994) [Reissue]" },
+    { num: "20.", artist: "All Time Low", album: "So Wrong, It's Right" },
+    { num: "00.", artist: "Dark The Suns", album: "In Darkness Comes Beauty" },
+    { isExtended: true, num: "21.", artist: "A Sound Mind", album: "Harmonia" },
+    { isExtended: true, num: "22.", artist: "Incura", album: ".Swords.Souls.Secrets." },
+    { isExtended: true, num: "23.", artist: "Chalklign", album: "Cains Theory" },
+    { isExtended: true, num: "24.", artist: "Soulidium", album: "Children of Chaos" },
+    { isExtended: true, num: "25.", artist: "The Exies", album: "A Modern Way of Living With The Truth" },
+    { isEp: true, artist: "Moesaboa", album: "The Untimely Death Of..." },
+    { isEp: true, artist: "The Threat", album: "The Threat" },
+    { isEp: true, artist: "Escape to Everything", album: "Outside The Lines" }
+  ],
+  2008: [
+    { num: "1.", artist: "(Un)said", album: "The Initial Transition" },
+    { num: "2.", artist: "Stuck In Kaos", album: "R.X." },
+    { num: "3.", artist: "Come to Dolly", album: "Dolly Grip" },
+    { num: "4.", artist: "10 Years", album: "Division" },
+    { num: "5.", artist: "Janus", album: "Red Right Return" },
+    { num: "6.", artist: "Draven", album: "Tomorrow" },
+    { num: "7.", artist: "Saturate", album: "Soul Element" },
+    { num: "8.", artist: "Hedged", album: "Serving Time" },
+    { num: "9.", artist: "Denial Method", album: "The Surface and the Vision" },
+    { num: "10.", artist: "The Butterfly Effect", album: "Final Conversation of Kings" },
+    { num: "11.", artist: "Seven Wiser", album: "Stronger" },
+    { num: "12.", artist: "Fades Away", album: "You'll Never Take Me Alive" },
+    { num: "13.", artist: "Red 13", album: "My Bitter Story" },
+    { num: "14.", artist: "Inprana", album: "Give, Take, Surrender" },
+    { num: "15.", artist: "Comfort For Change", album: "Stories That Didn't Hit The Page" },
+    { num: "16.", artist: "7 Days Away", album: "Death Cannot Seperate" },
+    { num: "17.", artist: "Shinedown", album: "The Sound of Madness" },
+    { num: "18.", artist: "Egypt Central", album: "Egypt Central" },
+    { num: "19.", artist: "Grouper", album: "Dragging a Dead Deer Up a Hill" },
+    { num: "19.", artist: "Roxette", album: "Look Sharp! (1988) [Reissue]" },
+    { num: "20.", artist: "Hit The Lights", album: "Skip School, Start Fights" },
+    { num: "00.", artist: "Norther", album: "N" },
+    { isExtended: true, num: "21.", artist: "Lovex", album: "Pretend or Surrender" },
+    { isExtended: true, num: "22.", artist: "Ashes Divide", album: "Keep Telling Myself It's Alright" },
+    { isExtended: true, num: "23.", artist: "Unset.", album: "Remains of a Dream" },
+    { isExtended: true, num: "24.", artist: "Awaking the Fallen", album: "Dum Spiro, Spero" },
+    { isExtended: true, num: "25.", artist: "Static Cycle", album: "When We Meet Again" },
+    { isEp: true, artist: "Redline", album: "Trapped Inside" },
+    { isEp: true, artist: "He Who Dredz", album: "Caged In Rage" },
+    { isEp: true, artist: "Before The Rise", album: "Seed to Soil" }
+  ],
+  2009: [
+    { num: "1.", artist: "Descended", album: "Beautiful Desperation" },
+    { num: "2.", artist: "Rishloo", album: "Feathergun" },
+    { num: "3.", artist: "Ikd-sj", album: "World's End Fruit Basket" },
+    { num: "4.", artist: "20XIII", album: "Just Take Two and Call Us in the Morning" },
+    { num: "5.", artist: "Miramar", album: "Fight Lights Up the Skies" },
+    { num: "6.", artist: "Dead Season", album: "Life Death" },
+    { num: "7.", artist: "Ill Angelic", album: "Shadows of the Past" },
+    { num: "8.", artist: "Knave", album: "Cognition" },
+    { num: "9.", artist: "Escape to Everything", album: "A Story Untold" },
+    { num: "10.", artist: "Signum A.D.", album: "Music For Morphine" },
+    { num: "11.", artist: "Burning Borders", album: "Yesterday's Gone" },
+    { num: "12.", artist: "Stria", album: "Chimera" },
+    { num: "13.", artist: "Kipling", album: "Lives and Walls" },
+    { num: "14.", artist: "Renegade Five", album: "Undergrounded Universe" },
+    { num: "15.", artist: "SaveNone", album: "Always. Never." },
+    { num: "16.", artist: "Emery", album: "…In Shallow Seas We Sail" },
+    { num: "17.", artist: "From Dark", album: "The Illusion of Color" },
+    { num: "18.", artist: "Fear of Domination", album: "Call of Schizophrenia" },
+    { num: "19.", artist: "Hope Sandoval", album: "Through the Devil Softly" },
+    { num: "19.", artist: "The Sundays", album: "Reading, Writing And Arithmetic (1990) [Reissue]" },
+    { num: "20.", artist: "Set Your Goals", album: "This Will Be the Death of Us" },
+    { num: "00.", artist: "Eternal Tears of Sorrow", album: "Children of the Dark Waters" },
+    { isExtended: true, num: "21.", artist: "Absolute Asylum", album: "Unchanged" },
+    { isExtended: true, num: "22.", artist: "Stare Down The Sun", album: "The Same Storm" },
+    { isExtended: true, num: "23.", artist: "Society Red", album: "Welcome to the Show" },
+    { isExtended: true, num: "24.", artist: "Surfact", album: "Euphoria" },
+    { isExtended: true, num: "25.", artist: "Seven Day Sonnet", album: "Reprisal" },
+    { isEp: true, artist: "Skincold", album: "Topic (2005-2009)" },
+    { isEp: true, artist: "Endrone", album: "Forever Is A Lie" },
+    { isEp: true, artist: "The Machine", album: "The Robot Menace" }
+  ],
+  2010: [
+    { num: "1.", artist: "thisONEless", album: "To Give Everything" },
+    { num: "2.", artist: "Melovine", album: "Blight" },
+    { num: "3.", artist: "Ark Peninsula", album: "Ark Peninsula" },
+    { num: "4.", artist: "Distortion Choice", album: "Way Out" },
+    { num: "5.", artist: "Back From Ashes", album: "261" },
+    { num: "6.", artist: "Cadaveres", album: "MindStream" },
+    { num: "7.", artist: "Spiridion", album: "A Moment of Clarity" },
+    { num: "8.", artist: "Quartered", album: "Walks Like a Ghost" },
+    { num: "9.", artist: "Sight Unscene", album: "Resilience" },
+    { num: "10.", artist: "Index Case", album: "Augustagein" },
+    { num: "11.", artist: "Montia", album: "Lust and Fire" },
+    { num: "12.", artist: "Lo-Pro", album: "The Beautiful Sounds of Revenge" },
+    { num: "13.", artist: "Under The Flood", album: "Alive in the Fire" },
+    { num: "14.", artist: "Souls Harbor", album: "Anxiety Society" },
+    { num: "15.", artist: "Khoma", album: "A Final Storm" },
+    { num: "16.", artist: "Dark From Day One", album: "The Fire Within" },
+    { num: "17.", artist: "Malrun", album: "Beauty in Chaos" },
+    { num: "18.", artist: "War of Ages", album: "Eternal" },
+    { num: "19.", artist: "Cocteau Twins", album: "Heaven Or Las Vegas (1990) [Reissue]" },
+    { num: "19.", artist: "Slowdive", album: "Souvlaki (1993) [Reissue]" },
+    { num: "20.", artist: "Motion City Soundtrack", album: "My Dinosaur Life" },
+    { num: "00.", artist: "Kalmah", album: "12 Gauge" },
+    { isExtended: true, num: "21.", artist: "Parabelle", album: "Reassembling the Icons" },
+    { isExtended: true, num: "22.", artist: "Digital Summer", album: "Counting The Hours" },
+    { isExtended: true, num: "23.", artist: "Vanisher", album: "The History Of Saints" },
+    { isExtended: true, num: "24.", artist: "Frozen Alice", album: "The Torino Scale" },
+    { isExtended: true, num: "25.", artist: "Les Discrets", album: "Septembre et ses dernières pensées" },
+    { isEp: true, artist: "Daybreak Embrace", album: "Tomorrow Awaits" },
+    { isEp: true, artist: "Five Star Failure", album: "EP" },
+    { isEp: true, artist: "55 Escape", album: "Angels And Demons" }
+  ],
+  2011: [
+    { num: "1.", artist: "CrowneVict", album: "We Are The Enemy" },
+    { num: "2.", artist: "Centox", album: "Centox" },
+    { num: "3.", artist: "Prospect Hill", album: "Impact" },
+    { num: "4.", artist: "Minora", album: "Imago" },
+    { num: "5.", artist: "Stealing Eden", album: "Truth In Tragedy" },
+    { num: "6.", artist: "Ceterum", album: "Fathom" },
+    { num: "7.", artist: "Staind", album: "Staind" },
+    { num: "8.", artist: "Junius", album: "Reports From The Threshold of Death" },
+    { num: "9.", artist: "The Silence Broken", album: "In Search of Hope" },
+    { num: "10.", artist: "Draven", album: "Mirror" },
+    { num: "11.", artist: "Sparzanza", album: "Folie A Cinq" },
+    { num: "12.", artist: "Allele", album: "Next To Parallel" },
+    { num: "13.", artist: "Cold", album: "Superfiction" },
+    { num: "14.", artist: "Tragedy Machine", album: "Pacify" },
+    { num: "15.", artist: "Chevelle", album: "Hats off To The Bull" },
+    { num: "16.", artist: "Ashes Remain", album: "What I've Become" },
+    { num: "17.", artist: "Scapegoat", album: "I Am Alien" },
+    { num: "18.", artist: "Ekotren", album: "The Dead of Night" },
+    { num: "19.", artist: "Kate Bush", album: "50 Words for Snow" },
+    { num: "19.", artist: "This Mortal Coil", album: "It'll End In Tears (1984) [Reissue]" },
+    { num: "20.", artist: "The Story So Far", album: "Under Soil And Dirt" },
+    { num: "00.", artist: "Omnium Gatherum", album: "New World Shadows" },
+    { isExtended: true, num: "21.", artist: "Thousand Needles In Red", album: "Empires" },
+    { isExtended: true, num: "22.", artist: "Burn Season", album: "This Long Time Coming" },
+    { isExtended: true, num: "23.", artist: "Fireal", album: "The Dark Side" },
+    { isExtended: true, num: "24.", artist: "Chasing Avalanche", album: "Without the Hour" },
+    { isExtended: true, num: "25.", artist: "Falling Up", album: "Your Sparkling Death Cometh" },
+    { isEp: true, artist: "Trancend", album: "True Love / Suicide" },
+    { isEp: true, artist: "Deligma", album: "Forever Faded" },
+    { isEp: true, artist: "Breathing Theory", album: "Parasite" }
+  ],
+  2012: [
+    { num: "1.", artist: "nuERA", album: "Dialysis" },
+    { num: "2.", artist: "Parabelle", album: "Your Starry Eyes Will Never Make Us Even" },
+    { num: "3.", artist: "MachinaTx", album: "The Process" },
+    { num: "4.", artist: "Lye", album: "Point of Origin" },
+    { num: "5.", artist: "The Veer Union", album: "Divide The Blackened Sky" },
+    { num: "6.", artist: "Pressure Recall", album: "World War Opera" },
+    { num: "7.", artist: "Dharmata", album: "Dharmata" },
+    { num: "8.", artist: "Silent Season", album: "Breaking Me Down" },
+    { num: "9.", artist: "Siamese Fighting Fish", album: "Breathe:See:Move" },
+    { num: "10.", artist: "The Chant", album: "A Healing Place" },
+    { num: "11.", artist: "Fall of Envy", album: "Poetic Rage" },
+    { num: "12.", artist: "I-Exist", album: "Humanity" },
+    { num: "13.", artist: "Eyes of Eli", album: "Eyes of Eli" },
+    { num: "14.", artist: "Waking Tera", album: "Envision" },
+    { num: "15.", artist: "Several Union", album: "Awake From The Game" },
+    { num: "16.", artist: "Fight The Fade", album: "What We Know" },
+    { num: "17.", artist: "Steryle", album: "Endless Winter" },
+    { num: "18.", artist: "Atoma", album: "Skylight" },
+    { num: "19.", artist: "Lana Del Rey", album: "Born to Die" },
+    { num: "19.", artist: "My Bloody Valentine", album: "Loveless (1991) [Reissue]" },
+    { num: "20.", artist: "Handguns", album: "Angst" },
+    { num: "00.", artist: "Before The Dawn", album: "Rise of The Phoenix" },
+    { isExtended: true, num: "21.", artist: "Enfold", album: "Melencholia I" },
+    { isExtended: true, num: "22.", artist: "Death & Desire", album: "The Army Marches" },
+    { isExtended: true, num: "23.", artist: "Aoria", album: "The Constant" },
+    { isExtended: true, num: "24.", artist: "Basement", album: "Colourmeinkindness" },
+    { isExtended: true, num: "25.", artist: "Good Night & Good Morning", album: "Narrowing Type" },
+    { isEp: true, artist: "iBurn", album: "Where It Begins" },
+    { isEp: true, artist: "Overhype", album: "Social Influenza" },
+    { isEp: true, artist: "SoulSwitch", album: "As It Seems" }
+  ],
+  2013: [
+    { num: "1.", artist: "Scars of Life", album: "A Heart Still Beats" },
+    { num: "2.", artist: "Impending Lies", album: "Until The Lights Burn Out" },
+    { num: "3.", artist: "Incura", album: "Incura" },
+    { num: "4.", artist: "Silence Is Broken", album: "Elevate" },
+    { num: "5.", artist: "Blacklistt", album: "Blacklistt" },
+    { num: "6.", artist: "Reckless Love", album: "Spirit" },
+    { num: "7.", artist: "Pestroy", album: "The Speed of Dark" },
+    { num: "8.", artist: "Dangerkids", album: "Collapse" },
+    { num: "9.", artist: "Love and Death", album: "Between Here & Lost" },
+    { num: "10.", artist: "Volbeat", album: "Outlaw Gentlemen & Shady Ladies" },
+    { num: "11.", artist: "Burning Solace", album: "In Darkness We Prevail" },
+    { num: "12.", artist: "Defending Cain", album: "Elements" },
+    { num: "13.", artist: "40 Below Summer", album: "Fire At Zero Gravity" },
+    { num: "14.", artist: "Spoken", album: "Illusion" },
+    { num: "15.", artist: "The Venetia Fair", album: "Every Sick, Disgusting Though We've Got In Our Brain" },
+    { num: "16.", artist: "Pop Evil", album: "Onyx" },
+    { num: "17.", artist: "Dreamshade", album: "The Gift of Life" },
+    { num: "18.", artist: "Still Remains", album: "Ceasing To Breathe" },
+    { num: "19.", artist: "Mazzy Star", album: "Seasons of Your Day" },
+    { num: "19.", artist: "My Bloody Valentine", album: "m b v" },
+    { num: "20.", artist: "The Wonder Years", album: "The Greatest Generation" },
+    { num: "00.", artist: "Shade Empire", album: "Omega Arcane" },
+    { isEp: true, artist: "Lovers And Liars", album: "Saboteur" },
+    { isEp: true, artist: "From Ashes to New", album: "From Ashes to New" },
+    { isEp: true, artist: "Sorepoint", album: "None of This" }
+  ],
+  2014: [
+    { num: "1.", artist: "Rednote", album: "Numerals" },
+    { num: "2.", artist: "NoSelf", album: "No Self" },
+    { num: "3.", artist: "Deadfall", album: "The First Harbinger" },
+    { num: "4.", artist: "Sydonia", album: "Reality Kicks" },
+    { num: "5.", artist: "Haster", album: "Let It Go" },
+    { num: "6.", artist: "KillSET", album: "Know Your Killer" },
+    { num: "7.", artist: "Starset", album: "Transmissions" },
+    { num: "8.", artist: "Hellyeah", album: "Blood for Blood" },
+    { num: "9.", artist: "Subscribe", album: "This Moment Will Be Gone Soon" },
+    { num: "10.", artist: "Inward of Eden", album: "Moments to Memories" },
+    { num: "11.", artist: "3 Years Hollow", album: "The Cracks" },
+    { num: "12.", artist: "Cyrenic", album: "Metaphor" },
+    { num: "13.", artist: "Life On Planet 9", album: "The Theory of Everything" },
+    { num: "14.", artist: "Join the Dead", album: "Distorted Cognition" },
+    { num: "15.", artist: "Deathstars", album: "The Perfect Cult" },
+    { num: "16.", artist: "Crown the Empire", album: "The Resistance: Rise of the Runaways" },
+    { num: "17.", artist: "Scamp", album: "The Deadcalm" },
+    { num: "18.", artist: "More Than a Thousand", album: "Vol. 5: Lost At Home" },
+    { num: "19.", artist: "Portishead", album: "Dummy (1994) [Reissue]" },
+    { num: "19.", artist: "Kate Bush", album: "Hounds of Love (1985) [Reissue]" },
+    { num: "20.", artist: "Forever Came Calling", album: "What Matters Most" },
+    { num: "00.", artist: "Kaunis Kuolematon", album: "Kylmä Kaunis Maailma" },
+    { isEp: true, artist: "Like Thieves", album: "Autumn's Twilight" },
+    { isEp: true, artist: "Osian", album: "Rhizome" },
+    { isEp: true, artist: "The Bunny The Bear", album: "Acoustic" }
+  ],
+  2015: [
+    { num: "1.", artist: "Stands With Fists", album: "Cinematic Mind" },
+    { num: "2.", artist: "Nosho", album: "I Remain" },
+    { num: "3.", artist: "From The Messenger", album: "From The Messenger" },
+    { num: "4.", artist: "The Vision Ablaze", album: "Youtopia" },
+    { num: "5.", artist: "Mindslip", album: "Mindslip" },
+    { num: "6.", artist: "LiViD", album: "As It Happens" },
+    { num: "7.", artist: "The Dreaming", album: "Rise Again" },
+    { num: "8.", artist: "Wearing Scars", album: "A Thousand Words" },
+    { num: "9.", artist: "Counterfate", album: "Chasing Life" },
+    { num: "10.", artist: "Riverside", album: "Love, Fear And The Time Machine" },
+    { num: "11.", artist: "Ascendant Stranger", album: "Finding The Surface" },
+    { num: "12.", artist: "New Design", album: "Far From Home" },
+    { num: "13.", artist: "AdaKain", album: "Never Coming Home" },
+    { num: "14.", artist: "Poynte", album: "Discreet Enemy" },
+    { num: "15.", artist: "Odd Crew", album: "Mark These Words" },
+    { num: "16.", artist: "Smash Into Pieces", album: "The Apocalypse DJ" },
+    { num: "17.", artist: "Get Scared", album: "Demons" },
+    { num: "18.", artist: "Ice Nine Kills", album: "Every Trick In The Book" },
+    { num: "19.", artist: "Beach House", album: "Depression Cherry" },
+    { num: "19.", artist: "The Cranberries", album: "No Need to Argue (1994) [Reissue]" },
+    { num: "20.", artist: "Neck Deep", album: "Life's Not Out to Get You" },
+    { num: "00.", artist: "Swallow the Sun", album: "Songs From the North I, II & III" },
+    { isEp: true, artist: "SoulSwitch", album: "RegeneratE" },
+    { isEp: true, artist: "Near Mind", album: "Beyond The Obvious" },
+    { isEp: true, artist: "Everybody Panic!", album: "Attack" }
+  ],
+  2016: [
+    { num: "1.", artist: "Haster", album: "The Current Sea" },
+    { num: "2.", artist: "Loya", album: "Aimovoria" },
+    { num: "3.", artist: "Opia", album: "Eon" },
+    { num: "4.", artist: "Cathleen", album: "Virus" },
+    { num: "5.", artist: "Novembre", album: "Ursa" },
+    { num: "6.", artist: "Dimphonic", album: "Nur5e" },
+    { num: "7.", artist: "Flaw", album: "Divided We Fall" },
+    { num: "8.", artist: "Astronoid", album: "Air" },
+    { num: "9.", artist: "Failure Anthem", album: "First World Problems" },
+    { num: "10.", artist: "Throes of Dawn", album: "Our Voices Shall Remain" },
+    { num: "11.", artist: "Thence", album: "We Are Left With A Song" },
+    { num: "12.", artist: "Inflator", album: "The Conditioning" },
+    { num: "13.", artist: "Fire from the Gods", album: "Narrative" },
+    { num: "14.", artist: "Silver End", album: "Spreading Fire" },
+    { num: "15.", artist: "Sinnergod", album: "Sinnergod" },
+    { num: "16.", artist: "Darkhaus", album: "When Sparks Ignite" },
+    { num: "17.", artist: "The Pineapple Thief", album: "Your Wilderness" },
+    { num: "18.", artist: "My Dear Addiction", album: "Kill The Silence" },
+    { num: "19.", artist: "Belly", album: "Star (1993) [Reissue]" },
+    { num: "19.", artist: "Sarah McLachlan", album: "Fumbling Towards Ecstasy (1993) [Reissue]" },
+    { num: "20.", artist: "Sunrise Skater Kids", album: "Friendville" },
+    { num: "00.", artist: "Insomnium", album: "Winter's Gate" },
+    { isEp: true, artist: "Thurkills Vision", album: "The Light" },
+    { isEp: true, artist: "Rednote", album: "Born Days In Continuum - Chapter 1: Unity" },
+    { isEp: true, artist: "The Impulsive", album: "Battle Worn" }
+  ],
+  2017: [
+    { num: "1.", artist: "My Ticket Home", album: "Unreal" },
+    { num: "2.", artist: "Adesta", album: "Rotations" },
+    { num: "3.", artist: "Come to Dolly", album: "Desire" },
+    { num: "4.", artist: "DED", album: "Mis-An-Thrope" },
+    { num: "5.", artist: "Inertia", album: "Dream Machine" },
+    { num: "6.", artist: "NoSelf", album: "Human-Cyborg Relations Episode I" },
+    { num: "7.", artist: "TrineATX", album: "Somewhere Under The Rainbow" },
+    { num: "8.", artist: "Santa Cruz", album: "Bad Blood Rising" },
+    { num: "9.", artist: "Adjacent to Nothing", album: "Lessons And Lesions" },
+    { num: "10.", artist: "Days of Jupiter", album: "New Awakening" },
+    { num: "11.", artist: "Caligula's Horse", album: "In Contact" },
+    { num: "12.", artist: "Sea in the Sky", album: "Everything All At Once" },
+    { num: "13.", artist: "XIII", album: "Asylum" },
+    { num: "14.", artist: "Burden of The Sky", album: "Cinis Ad Cinis" },
+    { num: "15.", artist: "Never Say Die", album: "Destroy + Rebuild" },
+    { num: "16.", artist: "Toothgrinder", album: "Phantom Amour" },
+    { num: "17.", artist: "Cigarettes After Sex", album: "Cigarettes After Sex" },
+    { num: "18.", artist: "Villain of the Story", album: "Wrapped In Vines, Covered In Thorns" },
+    { num: "19.", artist: "Mazzy Star", album: "So Tonight That I Might See (1993) [Reissue]" },
+    { num: "19.", artist: "Alison's Halo", album: "Eyedazzler (1998) [Reissue]" },
+    { num: "20.", artist: "WSTR", album: "Red, Green, or Inbetween" },
+    { num: "00.", artist: "Vargrav", album: "Netherstorm" },
+    { isEp: true, artist: "Orchards", album: "Idle" },
+    { isEp: true, artist: "Some Call Us Heroes", album: "Posi+Ive + Negativ" },
+    { isEp: true, artist: "Awaken the Giant", album: "Black & Blue" }
+  ],
+  2018: [
+    { num: "1.", artist: "Outbreak Xero", album: "Outbreak Xero" },
+    { num: "2.", artist: "Atlas", album: "Primitive" },
+    { num: "3.", artist: "Gunship", album: "Dark All Day" },
+    { num: "4.", artist: "Dance with the Dead", album: "Loved To Death" },
+    { num: "5.", artist: "Annisokay", album: "Arms" },
+    { num: "6.", artist: "Voodoo Diamond", album: "Darkness Becomes It" },
+    { num: "7.", artist: "Set for the Fall", album: "Still Just Breathing" },
+    { num: "8.", artist: "Stellar Circuits", album: "Ways We Haunt" },
+    { num: "9.", artist: "The Anix", album: "Shadow_Movement" },
+    { num: "10.", artist: "Stepping Sideways", album: "Harbinger" },
+    { num: "11.", artist: "To Whom It May", album: "The Great Filter" },
+    { num: "12.", artist: "Teenage Wrist", album: "Chrome Neon Jesus" },
+    { num: "13.", artist: "Erstwhile", album: "Erstwhile" },
+    { num: "14.", artist: "Fight Like Sin", album: "Identity" },
+    { num: "15.", artist: "The Intersphere", album: "The Grand Delusion" },
+    { num: "16.", artist: "The Five Hundred", album: "Bleed Red" },
+    { num: "17.", artist: "Asmodai", album: "Welcome To My Nightmare" },
+    { num: "18.", artist: "If I Were You", album: "Inner Signals" },
+    { num: "19.", artist: "Vashti Bunyan", album: "Just Another Diamond Day (1970) [Reissue]" },
+    { num: "19.", artist: "Linda Perhacs", album: "Parallelograms (1970) [Reissue]" },
+    { num: "20.", artist: "State Champs", album: "Living Proof" },
+    { num: "00.", artist: "Locomotora", album: "Vuodet, Vuoret" },
+    { isEp: true, artist: "Windup", album: "Second Recoil" },
+    { isEp: true, artist: "Modern Echo", album: "In Division" },
+    { isEp: true, artist: "Five Hundredth Year", album: "Monolith" }
+  ],
+  2019: [
+    { num: "1.", artist: "Stark", album: "Communion" },
+    { num: "2.", artist: "Echodrone", album: "Everything Starts to be a Reminder" },
+    { num: "3.", artist: "NoSelf", album: "Human-Cyborg Relations Episode 2" },
+    { num: "4.", artist: "Watch Out Stampede", album: "Northern Lights" },
+    { num: "5.", artist: "Motionless in White", album: "Disguise" },
+    { num: "6.", artist: "Factory 81", album: "Factory 81" },
+    { num: "7.", artist: "Relent", album: "Heart Attack" },
+    { num: "8.", artist: "Riverline", album: "Riverline" },
+    { num: "9.", artist: "Breaking Through", album: "Something To Believe In" },
+    { num: "10.", artist: "Nine Shrines", album: "Retribution Therapy" },
+    { num: "11.", artist: "American Football", album: "American Football (LP3)" },
+    { num: "12.", artist: "Danyell", album: "Reopen A Wound" },
+    { num: "13.", artist: "Terminal Zero", album: "Control" },
+    { num: "14.", artist: "Saint Asonia", album: "Flawed Design" },
+    { num: "15.", artist: "Loser", album: "Never Young" },
+    { num: "16.", artist: "Seven Past Sunset", album: "Seven Past Sunset" },
+    { num: "17.", artist: "Wolves at the Gate", album: "Eclipse" },
+    { num: "18.", artist: "Any Given Day", album: "Overpower" },
+    { num: "19.", artist: "Ison", album: "Inner - Space" },
+    { num: "19.", artist: "Weyes Blood", album: "Titanic Rising" },
+    { num: "20.", artist: "Millencolin", album: "SOS" },
+    { num: "00.", artist: "Hanging Garden", album: "Into That Good Night" },
+    { isEp: true, artist: "The Broken Asylum", album: "Self Titled" },
+    { isEp: true, artist: "Samsara", album: "Reap What You Sow" },
+    { isEp: true, artist: "Charcoal Tongue", album: "72 Hours: Recovery" }
+  ],
+  2020: [
+    { num: "1.", artist: "Chaoseum", album: "Second Life" },
+    { num: "2.", artist: "TrineATX", album: "Haunt Me Slowly" },
+    { num: "3.", artist: "Dimphonic", album: "Strangeplayer" },
+    { num: "4.", artist: "Veio", album: "Vitruvian" },
+    { num: "5.", artist: "City of Souls", album: "Synæsthesia" },
+    { num: "6.", artist: "Into The Void", album: "The Way We Are" },
+    { num: "7.", artist: "Canohead", album: "Subface" },
+    { num: "8.", artist: "One Way North", album: "To Light" },
+    { num: "9.", artist: "North of Never", album: "Overdue For A Miracle" },
+    { num: "10.", artist: "These Four Walls", album: "This Is Not A Future" },
+    { num: "11.", artist: "BrokenRail", album: "Beautiful Chaos" },
+    { num: "12.", artist: "Saul", album: "Rise as Equals" },
+    { num: "13.", artist: "Ravenscode", album: "Fire and Storm" },
+    { num: "14.", artist: "Higher Power", album: "27 Miles Underwater" },
+    { num: "15.", artist: "Add1ction", album: "Leave It All Behind" },
+    { num: "16.", artist: "Sight Unscene", album: "Sight Unscene" },
+    { num: "17.", artist: "Judder Leinenbach", album: "Diary of The Decades" },
+    { num: "18.", artist: "Falset", album: "We Follow or Lead the Way" },
+    { num: "19.", artist: "Lush", album: "Spooky (1992) [Reissue]" },
+    { num: "19.", artist: "Fiona Apple", album: "Fetch the Bolt Cutters" },
+    { num: "20.", artist: "Anti-Flag", album: "20/20 Vision" },
+    { num: "00.", artist: "Noumena", album: "Anima" },
+    { isEp: true, artist: "Asleep in the Wake", album: "Emergent" },
+    { isEp: true, artist: "2 Metres Apart", album: "Buried Giant" },
+    { isEp: true, artist: "Zero Mindset", album: "Ignition Sequence I & II" }
+  ],
+  2021: [
+    { num: "1.", artist: "Tetrarch", album: "Unstable" },
+    { num: "2.", artist: "Silent Theory", album: "Hunt Or Be Hunted" },
+    { num: "3.", artist: "Sinshrift", album: "Sinshrift" },
+    { num: "4.", artist: "Blood Youth", album: "Visions of Another Hell" },
+    { num: "5.", artist: "Revel", album: "War Inside" },
+    { num: "6.", artist: "Deadwaves", album: "What It Means" },
+    { num: "7.", artist: "Black Coast", album: "Outworld" },
+    { num: "8.", artist: "State of Illusion", album: "Pluto's Ghost" },
+    { num: "9.", artist: "Death Blooms", album: "Life Is Pain" },
+    { num: "10.", artist: "Mister Misery", album: "A Brighter Side of Death" },
+    { num: "11.", artist: "Ignite the Fire", album: "The Fallout" },
+    { num: "12.", artist: "Twiztid", album: "Unlikely Prescription" },
+    { num: "13.", artist: "Enimus", album: "Tokamak" },
+    { num: "14.", artist: "Darkenside", album: "Descent" },
+    { num: "15.", artist: "Citizen Soldier", album: "This Is Your Sign Part I" },
+    { num: "16.", artist: "Daze of June", album: "Tainted Blood" },
+    { num: "17.", artist: "Times of Grace", album: "Songs of Loss and Separation" },
+    { num: "18.", artist: "Heedless Elegance", album: "Libra" },
+    { num: "19.", artist: "Radio Supernova", album: "Takaisin" },
+    { num: "19.", artist: "Lucid Express", album: "Lucid Express" },
+    { num: "20.", artist: "Youth Fountain", album: "Keepsakes & Reminders" },
+    { num: "00.", artist: "Ulthima", album: "Symphony of the Night" },
+    { isEp: true, artist: "Roju", album: "NIL" },
+    { isEp: true, artist: "Singe", album: "Pollution" },
+    { isEp: true, artist: "Lilyhammer", album: "Twisted" }
+  ],
+  2022: [
+    { num: "1.", artist: "Motionless in White", album: "Scoring The End of The World" },
+    { num: "2.", artist: "Abduction", album: "Abduction" },
+    { num: "3.", artist: "Like a Storm", album: "Okura" },
+    { num: "4.", artist: "Mantah", album: "Evoke" },
+    { num: "5.", artist: "The Icarus Plan", album: "The Icarus Plan" },
+    { num: "6.", artist: "Silly Goose", album: "The Streets Heard It First" },
+    { num: "7.", artist: "Enmy", album: "Breaking Down" },
+    { num: "8.", artist: "Black Map", album: "Melodoria" },
+    { num: "9.", artist: "Fleshwater", album: "We're Not Here To Be Loved" },
+    { num: "10.", artist: "Moodring", album: "Stargazer" },
+    { num: "11.", artist: "Palisades", album: "Reaching Hypercritical" },
+    { num: "12.", artist: "Jordan Red", album: "Hands That Built The World" },
+    { num: "13.", artist: "Iconist", album: "Iconist" },
+    { num: "14.", artist: "Sinner's Rise", album: "The Brink of Despair" },
+    { num: "15.", artist: "Thousand Thoughts", album: "Better than Never" },
+    { num: "16.", artist: "Black Lakes", album: "For All We've Left Behind" },
+    { num: "17.", artist: "Thy Witness", album: "Of Founders And Fragments" },
+    { num: "18.", artist: "Memphis May Fire", album: "Remade In Misery" },
+    { num: "19.", artist: "Aqua", album: "Aquarium (1997) [Reissue]" },
+    { num: "19.", artist: "lovesliescrushing", album: "Xuvetyn (1996) [Reissue]" },
+    { num: "20.", artist: "No Pressure", album: "No Pressure" },
+    { num: "00.", artist: "Pestilent Hex", album: "The Ashen Abhorrence" },
+    { isEp: true, artist: "Drowner", album: "Holding On To Life" },
+    { isEp: true, artist: "NVision", album: "NVision" },
+    { isEp: true, artist: "Dark Divine", album: "Halloweentown" }
+  ],
+  2023: [
+    { num: "1.", artist: "Ashes Like Rain", album: "Ashes Like Rain" },
+    { num: "2.", artist: "Flash Back", album: "Drip So Slow" },
+    { num: "3.", artist: "Night Rider", album: "Night Rider" },
+    { num: "4.", artist: "Dark Divine", album: "Deadly Fun" },
+    { num: "5.", artist: "Ville Valo", album: "Neon Noir" },
+    { num: "6.", artist: "Any Given Sin", album: "War Within" },
+    { num: "7.", artist: "Another Day Dawns", album: "Finding Peace Through All The Noise" },
+    { num: "8.", artist: "Set the Sun", album: "At War" },
+    { num: "9.", artist: "The Calm", album: "The Calm" },
+    { num: "10.", artist: "Staind", album: "Confessions of The Fallen" },
+    { num: "11.", artist: "Point North", album: "Prepare For Despair" },
+    { num: "12.", artist: "Block of Flats", album: "No Hope for the Hopeless" },
+    { num: "13.", artist: "Holding Absence", album: "The Noble Art of Self Destruction" },
+    { num: "14.", artist: "Siilk", album: "Fall In Place" },
+    { num: "15.", artist: "Deer Death", album: "Deer Death" },
+    { num: "16.", artist: "Cruel Queen", album: "...And Then It Ends" },
+    { num: "17.", artist: "For the Fallen Dreams", album: "For The Fallen Dreams" },
+    { num: "18.", artist: "Currents", album: "The Death We Seek" },
+    { num: "19.", artist: "Björk", album: "Debut (1993) [Reissue]" },
+    { num: "19.", artist: "Julee Cruise", album: "Floating Into The Night (1989) [Reissue]" },
+    { num: "20.", artist: "Bearings", album: "The Best Part About Being Human" },
+    { num: "00.", artist: "Moonlight Sorcery", album: "Horned Lord of the Thorned Castle" },
+    { isEp: true, artist: "Zonezero", album: "The Chaos Theory" },
+    { isEp: true, artist: "D.R.E.A.D.", album: "Tales For Kids... And Tattered People" },
+    { isEp: true, artist: "Alborn", album: "Push" }
+  ],
+  2024: [
+    { num: "1.", artist: "In Thorns", album: "The Last Bead On a Cord of Songs" },
+    { num: "2.", artist: "Waves of Distortion", album: "Shattered" },
+    { num: "3.", artist: "A Somerset Parade", album: "Carcosa" },
+    { num: "4.", artist: "HeadTrip Trauma", album: "Infected" },
+    { num: "5.", artist: "The Veer Union", album: "Welcome to Dystopia" },
+    { num: "6.", artist: "Cantervice", album: "Zero Hour" },
+    { num: "7.", artist: "Karabooza", album: "The Beauty of Bad Decisions" },
+    { num: "8.", artist: "Burn The Evidence", album: "Case 01" },
+    { num: "9.", artist: "FiveByFive", album: "Phuck Around Phind Out" },
+    { num: "10.", artist: "Ends With A Bullet", album: "The Game" },
+    { num: "11.", artist: "Counting Silence", album: "Ten Birds" },
+    { num: "12.", artist: "Vlad in Tears", album: "Relapse" },
+    { num: "13.", artist: "The Cure", album: "Songs of a Lost World" },
+    { num: "14.", artist: "Flat Black", album: "Dark Side of the Brain" },
+    { num: "15.", artist: "Trauma Ray", album: "Chameleon" },
+    { num: "16.", artist: "I Promised the World", album: "Fear of The Fall" },
+    { num: "17.", artist: "Defects", album: "Modern Error" },
+    { num: "18.", artist: "Arriving Home", album: "Hunters & Collectors" },
+    { num: "19.", artist: "Cranes", album: "Collected Works Vol 1: 1989-1997 [Remastered]" },
+    { num: "19.", artist: "The Darling Buds", album: "Erotica (1992) [Reissue]" },
+    { num: "20.", artist: "Sum 41", album: "Heaven :x: Hell" },
+    { num: "00.", artist: "Octoploid", album: "Beyond The Aeons" },
+    { isEp: true, artist: "Pleroma", album: "Lost Inside / Pleroma" },
+    { isEp: true, artist: "Simon Says", album: "Retrograde" },
+    { isEp: true, artist: "Daughtry", album: "Shock to the System (Part One)" }
+  ],
+  2025: [
+    { num: "1.", artist: "Split Chain", album: "Motionblur" },
+    { num: "2.", artist: "Bleed", album: "Bleed" },
+    { num: "3.", artist: "Zorro Nebula", album: "Prisoner" },
+    { num: "4.", artist: "Stepping Sideways", album: "Rebirth" },
+    { num: "5.", artist: "The World Is a Beautiful Place & I Am No Longer Afraid to Die", album: "Dreams of Being Dust" },
+    { num: "6.", artist: "Astronoid", album: "Stargod" },
+    { num: "7.", artist: "The Lucidia Project", album: "The Twilight Affliction" },
+    { num: "8.", artist: "The Halo Method", album: "The Halo Method" },
+    { num: "9.", artist: "Burnside", album: "New Breed" },
+    { num: "10.", artist: "Landmvrks", album: "The Darkest Place I've Ever Been" },
+    { num: "11.", artist: "Dead Eyes", album: "Black Hole Heart" },
+    { num: "12.", artist: "Stepa", album: "Icarus Flight" },
+    { num: "13.", artist: "40 Below Summer", album: "Untethered" },
+    { num: "14.", artist: "Black Out The Sun", album: "More to Life" },
+    { num: "15.", artist: "Zero Mindset", album: "Nightdive" },
+    { num: "16.", artist: "Hinder", album: "Back To Life" },
+    { num: "17.", artist: "Steven Hufalar", album: "Memento Mori" },
+    { num: "18.", artist: "Dreamwake", album: "The Lost Years" },
+    { num: "19.", artist: "Wisp", album: "If Not Winter" },
+    { num: "19.", artist: "Night Tapes", album: "Portals // Polarities" },
+    { num: "20.", artist: "Rabies", album: "High On Sugar" },
+    { num: "00.", artist: "Voidfallen", album: "The Rituals of Resilience" },
+    { isEp: true, artist: "Ethel Cain", album: "Perverts" },
+    { isEp: true, artist: "Sage", album: "Heartwired" },
+    { isEp: true, artist: "Vower", album: "A Storm Lined With Silver" }
+  ],
+  2026: [
+    { num: "1.", artist: "Calm", album: "When The Sky Falls" },
+    { num: "2.", artist: "Junius", album: "Sotera" },
+    { num: "3.", artist: "Bear Ghost", album: "Tiny Hitman" },
+    { num: "4.", artist: "Cold Night for Alligators", album: "With All That’s Left" },
+    { num: "5.", artist: "Karmanjakah", album: "Diamond Morning" },
+    { num: "6.", artist: "Failure", album: "Location Lost" },
+    { num: "7.", artist: "Citizen", album: "Halcyon Blues" },
+    { num: "8.", artist: "∞", album: "Kuinka Löydän Luoksesi" },
+    { num: "9.", artist: "Atlas", album: "Sunder" },
+    { num: "10.", artist: "The Afghan Whigs", album: "Soft Control" },
+    { num: "11.", artist: "Fallweather", album: "Because You Were There" },
+    { num: "12.", artist: "Chalk Hands", album: "The Line That Shapes the Coast of Us" },
+    { num: "13.", artist: "Ostraca", album: "Thread" },
+    { num: "14.", artist: "Interpol", album: "This Mirror Weighs a Ton" },
+    { num: "15.", artist: "American Football", album: "American Football (LP4)" },
+    { num: "16.", artist: "Concision", album: "In Due Time" },
+    { num: "17.", artist: "Sleeping Pulse", album: "Dreams & Limitations" },
+    { num: "18.", artist: "The Night Eternal", album: "Cold Velvet" },
+    { num: "19.", artist: "Shye", album: "The Doves Came Home" },
+    { num: "19.", artist: "she's green", album: "Wisteria / Chrysalis / Swallowtail" },
+    { num: "20.", artist: "Victory Kid", album: "Catalyst" },
+    { num: "00.", artist: "Oddland", album: "Unilluminate to Illuminate" },
+    { isEp: true, artist: "Thrilled", album: "Shifted Line" },
+    { isEp: true, artist: "I Promised the World", album: "I Promised the World" },
+    { isEp: true, artist: "Toothpick", album: "Change Is Everything" }
+  ]
+};
+
+const yearStyles = {
+    1997: { '--num-color': '#D6F3FF', '--artist-color': '#38A6FF', '--album-color': '#FFC34A', '--font-family': 'Anta, sans-serif' },
+    1998: { '--num-color': '#FF9F1C', '--artist-color': '#D8F3DC', '--album-color': '#6B9080', '--font-family': 'Amarante, sans-serif' },
+    1999: { '--num-color': '#FF2400', '--artist-color': '#B3E5FC', '--album-color': '#F8F4FF', '--font-family': 'Cinzel, sans-serif' },
+    2000: { '--num-color': '#F45A9B', '--artist-color': '#A38BFF', '--album-color': '#D4BDF5', '--font-family': 'Marcellus, sans-serif' },
+    2001: { '--num-color': '#4ADE80', '--artist-color': '#F1F5F9', '--album-color': '#FCD34D', '--font-family': 'Milonga, sans-serif' },
+    2002: { '--num-color': '#48CAE4', '--artist-color': '#FFCC00', '--album-color': '#FFF3D1', '--font-family': 'Acme, sans-serif' },
+    2003: { '--num-color': '#EDC9AF', '--artist-color': '#E0F7FA', '--album-color': '#00A8FF', '--font-family': 'Josefin Sans, sans-serif' },
+    2004: { '--num-color': '#FFE5B4', '--artist-color': '#EAF0F6', '--album-color': '#B5CAD6', '--font-family': 'Righteous, sans-serif' },
+    2005: { '--num-color': '#FFEDB3', '--artist-color': '#FFFCF2', '--album-color': '#E6D3B9', '--font-family': 'ZCOOL XiaoWei, sans-serif' },
+    2006: { '--num-color': '#F5A623', '--artist-color': '#8DE4FF', '--album-color': '#B2D6EE', '--font-family': 'Share Tech, sans-serif' },
+    2007: { '--num-color': '#FFFF9C', '--artist-color': '#E0F7FA', '--album-color': '#00FFD1', '--font-family': 'Finlandica Headline, sans-serif' },
+    2008: { '--num-color': '#FB923C', '--artist-color': '#E2E8F0', '--album-color': '#7DD3FC', '--font-family': 'Aldrich, sans-serif' },
+    2009: { '--num-color': '#EE82EE', '--artist-color': '#FFFF00', '--album-color': '#FFFFFF', '--font-family': 'Jura, sans-serif' },
+    2010: { '--num-color': '#00FA9A', '--artist-color': '#FFFFFF', '--album-color': '#A9A9A9', '--font-family': 'Roboto, sans-serif' },
+    2011: { '--num-color': '#C83F3F', '--artist-color': '#DEB887', '--album-color': '#808A90', '--font-family': 'PT Mono, sans-serif' },
+    2012: { '--num-color': '#667766', '--artist-color': '#00FF66', '--album-color': '#FFFFFF', '--font-family': 'Ubuntu Mono, sans-serif' },
+    2013: { '--num-color': '#FF1E27', '--artist-color': '#FFFFFF', '--album-color': '#A0A5B5', '--font-family': 'Science Gothic, sans-serif' },
+    2014: { '--num-color': '#1FE1D1', '--artist-color': '#FFFFFF', '--album-color': '#C2B49A', '--font-family': 'Vollkorn, sans-serif' },
+    2015: { '--num-color': '#F2A7C3', '--artist-color': '#E6E6FA', '--album-color': '#99FF99', '--font-family': 'IM Fell Double Pica, sans-serif' },
+    2016: { '--num-color': '#FF69B4', '--artist-color': '#F9E09B', '--album-color': '#42AAFF', '--font-family': 'Comfortaa, sans-serif' },
+    2017: { '--num-color': '#FBEC5D', '--artist-color': '#E0FFFF', '--album-color': '#FFA45B', '--font-family': 'Underdog, sans-serif' },
+    2018: { '--num-color': '#FF9D42', '--artist-color': '#ECEFF1', '--album-color': '#00BFFF', '--font-family': 'Gafata, sans-serif' },
+    2019: { '--num-color': '#B0C4DE', '--artist-color': '#E6C594', '--album-color': '#F5F5F0', '--font-family': 'Life Savers, sans-serif' },
+    2020: { '--num-color': '#00F0FF', '--artist-color': '#D9E2EC', '--album-color': '#829AB1', '--font-family': 'Anonymous Pro, sans-serif' },
+    2021: { '--num-color': '#00BFFF', '--artist-color': '#E0E6ED', '--album-color': '#9DB2BF', '--font-family': 'Federo, sans-serif' },
+    2022: { '--num-color': '#FFF59D', '--artist-color': '#A7F3D0', '--album-color': '#C7F994', '--font-family': 'Albert Sans, sans-serif' },
+    2023: { '--num-color': '#DCE3B6', '--artist-color': '#329A88', '--album-color': '#B3BD87', '--font-family': 'Urbanist, sans-serif' },
+    2024: { '--num-color': '#FFFFFF', '--artist-color': '#B0C4DE', '--album-color': '#697D8C', '--font-family': 'Geist, sans-serif' },
+    2025: { '--num-color': '#CD5C5C', '--artist-color': '#98FB98', '--album-color': '#527865', '--font-family': 'Quantico, sans-serif' },
+    2026: { '--num-color': '#FFF6E9', '--artist-color': '#00FF9D', '--album-color': '#38BDF8', '--font-family': 'Caudex, sans-serif' }
+};
+
+const yearImages = {
+    default: 'Images/1997.webp',
+    1998: 'Images/1998.webp',
+    1999: 'Images/1999.webp',
+    2000: 'Images/2000.webp',
+    2001: 'Images/2001.webp',
+    2002: 'Images/2002.webp',
+    2003: 'Images/2003.webp',
+    2004: 'Images/2004.webp',
+    2005: 'Images/2005.webp',
+    2006: 'Images/2006.webp',
+    2007: 'Images/2007.webp',
+    2008: 'Images/2008.webp',
+    2009: 'Images/2009.webp',
+    2010: 'Images/2010.webp',
+    2011: 'Images/2011.webp',
+    2012: 'Images/2012.webp',
+    2013: 'Images/2013.webp',
+    2014: 'Images/2014.webp',
+    2015: 'Images/2015.webp',
+    2016: 'Images/2016.webp',
+    2017: 'Images/2017.webp',
+    2018: 'Images/2018.webp',
+    2019: 'Images/2019.webp',
+    2020: 'Images/2020.webp',
+    2021: 'Images/2021.webp',
+    2022: 'Images/2022.webp',
+    2023: 'Images/2023.webp',
+    2024: 'Images/2024.webp',
+    2025: 'Images/2025.webp',
+    2026: 'Images/2026.webp'
+};
+
+function preloadImages() {
+    const urls = Object.values(yearImages);
+    urls.forEach(url => {
+        const img = new Image();
+        img.src = url;
+    });
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    preloadImages();
+
+    const homeScreen = document.getElementById('homeScreen');
+    const topScreen = document.getElementById('topScreen');
+    const homeTitle = document.getElementById('homeTitle');
+    const backHomeLink = document.getElementById('backHomeLink');
+    const poster = document.getElementById('poster');
+    const topContainer = document.getElementById('topContainer');
+    const topTitle = document.getElementById('topTitle');
+    const tabsWrapper = document.getElementById('tabsWrapper');
+    const panelWrapper = document.getElementById('panelWrapper');
+    const listContent = document.getElementById('listContent');
+    const tabsList = document.getElementById('tabsList');
+    const randomBtn = document.getElementById('random-btn-static');
+    const modalStatic = document.getElementById('modalStatic');
+    const albumStatic = document.getElementById('albumStatic');
+    const closeStatic = document.getElementById('closeStatic');
+
+    const searchInput = document.getElementById('searchInput');
+    const searchClear = document.getElementById('searchClear');
+
+    let currentYear = 1997;
+    let tabsVisible = false;
+    let panelVisible = false;
+    let isFading = false;
+    let searchActive = false;
+    let searchResults = [];
+    let searchTimeout = null;
+    const renderCache = {};
+
+    function getRandomAlbumFromData() {
+        const albums = [];
+        for (let year in data) {
+            data[year].forEach(item => {
+                if (item.artist && item.album) {
+                    albums.push({
+                        name: item.artist + ' - ' + item.album,
+                        year: year,
+                        isEP: item.isEp || false,
+                        isExtended: item.isExtended || false
+                    });
+                }
+            });
+        }
+        if (albums.length === 0) return null;
+        return albums[Math.floor(Math.random() * albums.length)];
+    }
+
+    function showRandomAlbum() {
+        const album = getRandomAlbumFromData();
+        if (!album) {
+            albumStatic.textContent = 'Нет альбомов';
+        } else {
+            let str = album.name + ' (' + album.year + ')';
+            if (album.isEP) str = album.name + ' [EP] (' + album.year + ')';
+            else if (album.isExtended) str = album.name + ' [Extended] (' + album.year + ')';
+            albumStatic.textContent = str;
+        }
+        modalStatic.classList.add('active');
+    }
+
+    function closeModal() {
+        modalStatic.classList.remove('active');
+    }
+
+    randomBtn.addEventListener('click', showRandomAlbum);
+    closeStatic.addEventListener('click', closeModal);
+    modalStatic.addEventListener('click', function(e) {
+        if (e.target === this) closeModal();
+    });
+
+    function switchToTopMode() {
+        closeModal();
+        document.body.classList.add('no-scroll');
+        homeScreen.style.display = 'none';
+        topScreen.classList.add('active');
+        applyYearStyles(currentYear, false);
+        if (!tabsList.children.length) createTabs();
+        tabsVisible = false;
+        panelVisible = false;
+        updateVisibility();
+        updateTabActiveStates();
+        clearSearch();
+    }
+
+    function switchToHomeMode() {
+        document.body.classList.remove('no-scroll');
+        homeScreen.style.display = 'flex';
+        topScreen.classList.remove('active');
+        closeModal();
+    }
+
+    function applyYearStyles(year, animate) {
+        const styles = yearStyles[year] || yearStyles[1997];
+        for (let prop in styles) {
+            topContainer.style.setProperty(prop, styles[prop]);
+        }
+
+        const bgImage = yearImages[year] || yearImages.default;
+
+        if (animate) {
+            poster.classList.add('fade-out');
+            setTimeout(() => {
+                poster.style.setProperty('--bg-image', `url(${bgImage})`);
+                poster.classList.remove('fade-out');
+            }, 600);
+        } else {
+            poster.style.setProperty('--bg-image', `url(${bgImage})`);
+        }
+    }
+
+    function buildListHTML(year) {
+        const yearData = data[year];
+        if (!yearData || yearData.length === 0) {
+            return '<li style="color: #888; padding: 10px;">Coming Soon...</li>';
+        }
+        const normal = yearData.filter(i => !i.isEp && !i.isExtended);
+        const extended = yearData.filter(i => i.isExtended);
+        const eps = yearData.filter(i => i.isEp);
+        let html = '';
+        normal.forEach(item => {
+            html += `<li><span class="num">${item.num || ''}</span> <span class="artist">${item.artist}</span><span class="sep"> — </span><span class="album">${item.album}</span></li>`;
+        });
+        if (extended.length) {
+            html += `<li class="section-label">Extended:</li>`;
+            extended.forEach(item => {
+                html += `<li class="section-item extended-item"><span class="num">${item.num || ''}</span> <span class="artist">${item.artist}</span><span class="sep"> — </span><span class="album">${item.album}</span></li>`;
+            });
+        }
+        if (eps.length) {
+            html += `<li class="section-label">EP's:</li>`;
+            eps.forEach(item => {
+                html += `<li class="section-item"><span class="artist">${item.artist}</span><span class="sep"> — </span><span class="album">${item.album}</span></li>`;
+            });
+        }
+        return html;
+    }
+
+    function renderList(year, results = null) {
+        if (results !== null) {
+            if (results.length === 0) {
+                listContent.innerHTML = '<li style="color: #888; padding: 10px;">Ничего не найдено</li>';
+            } else {
+                let html = '';
+                results.slice(0, 50).forEach(result => {
+                    const item = result.item;
+                    const tag = item.isEp ? ' [EP]' : (item.isExtended ? ' [Extended]' : '');
+                    html += `<li data-year="${result.year}" data-artist="${item.artist}" data-album="${item.album}" data-isep="${item.isEp ? 'true' : 'false'}" data-isext="${item.isExtended ? 'true' : 'false'}">
+                                <span class="num">${item.num || ''}</span>
+                                <span class="artist">${item.artist}</span>
+                                <span class="sep"> — </span>
+                                <span class="album">${item.album}${tag}</span>
+                            </li>`;
+                });
+                listContent.innerHTML = html;
+            }
+            return;
+        }
+
+        if (!renderCache[year]) {
+            renderCache[year] = buildListHTML(year);
+        }
+        listContent.innerHTML = renderCache[year];
+    }
+
+    function updateTabActiveStates() {
+        const buttons = document.querySelectorAll('.tab-button');
+        buttons.forEach(btn => {
+            const year = Number(btn.dataset.year);
+            const isActive = panelVisible && year === currentYear;
+            btn.classList.toggle('active', isActive);
+            btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            btn.setAttribute('tabindex', isActive ? '0' : '-1');
+        });
+    }
+
+    function switchYear(year) {
+        if (isFading) return;
+        if (searchActive) clearSearch();
+
+        if (currentYear === year) {
+            panelVisible = !panelVisible;
+            updateVisibility();
+            updateTabActiveStates();
+            if (panelVisible) renderList(year);
+            return;
+        }
+
+        currentYear = year;
+        tabsVisible = true;
+        panelVisible = true;
+        renderList(year);
+        applyYearStyles(year, true);
+        updateVisibility();
+        updateTabActiveStates();
+    }
+
+    function updateVisibility() {
+        if (tabsVisible) tabsWrapper.classList.add('visible');
+        else tabsWrapper.classList.remove('visible');
+        if (panelVisible && tabsVisible) panelWrapper.classList.add('visible');
+        else panelWrapper.classList.remove('visible');
+    }
+
+    function createTabs() {
+        const years = Object.keys(data).sort((a, b) => a - b);
+        let html = '';
+        years.forEach(year => {
+            html += `<li><button class="tab-button" data-year="${year}" role="tab" aria-selected="false" tabindex="-1">${year}</button></li>`;
+        });
+        tabsList.innerHTML = html;
+    }
+
+    tabsList.addEventListener('click', function(e) {
+        const btn = e.target.closest('.tab-button');
+        if (!btn) return;
+        const year = Number(btn.dataset.year);
+        switchYear(year);
+    });
+
+    function performSearch(query) {
+        const trimmed = query.trim();
+        if (trimmed.length < 2) {
+            if (searchActive) clearSearch();
+            return;
+        }
+
+        const lowerQuery = trimmed.toLowerCase();
+        const results = [];
+
+        for (let year in data) {
+            const yearData = data[year];
+            if (!yearData || !yearData.length) continue;
+            yearData.forEach(item => {
+                const artistMatch = item.artist && item.artist.toLowerCase().includes(lowerQuery);
+                const albumMatch = item.album && item.album.toLowerCase().includes(lowerQuery);
+                if (artistMatch || albumMatch) {
+                    results.push({ year, item });
+                }
+            });
+        }
+
+        searchResults = results;
+        searchActive = true;
+        renderList(null, results);
+
+        tabsWrapper.classList.remove('visible');
+        panelWrapper.classList.add('visible');
+        searchClear.style.display = 'block';
+        updateTabActiveStates();
+    }
+
+    function clearSearch() {
+        searchActive = false;
+        searchResults = [];
+        searchInput.value = '';
+        searchClear.style.display = 'none';
+        updateVisibility();
+        if (panelVisible) renderList(currentYear);
+        updateTabActiveStates();
+        document.querySelectorAll('.top-list li.highlight').forEach(el => el.classList.remove('highlight'));
+    }
+
+    searchInput.addEventListener('input', function() {
+        const val = this.value;
+        if (searchTimeout) clearTimeout(searchTimeout);
+        if (val.length >= 2) {
+            searchTimeout = setTimeout(() => {
+                performSearch(val);
+            }, 300);
+        } else if (searchActive) {
+            clearSearch();
+        }
+    });
+
+    searchClear.addEventListener('click', function() {
+        clearSearch();
+        searchInput.focus();
+    });
+
+    listContent.addEventListener('click', function(e) {
+        const li = e.target.closest('li');
+        if (!li) return;
+        if (searchActive) {
+            const year = li.dataset.year;
+            const artist = li.dataset.artist;
+            const album = li.dataset.album;
+            if (!year || !artist || !album) return;
+
+            clearSearch();
+
+            const targetYear = parseInt(year, 10);
+            switchYear(targetYear);
+
+            setTimeout(() => {
+                const items = listContent.querySelectorAll('li');
+                let found = null;
+                for (let el of items) {
+                    const a = el.querySelector('.artist');
+                    const al = el.querySelector('.album');
+                    if (a && al && a.textContent.trim() === artist && al.textContent.trim() === album) {
+                        found = el;
+                        break;
+                    }
+                }
+                if (found) {
+                    document.querySelectorAll('.top-list li.highlight').forEach(el => el.classList.remove('highlight'));
+                    found.classList.add('highlight');
+                    found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }, 400);
+        }
+    });
+
+    topTitle.addEventListener('click', function(e) {
+        e.preventDefault();
+        if (searchActive) clearSearch();
+        tabsVisible = !tabsVisible;
+        if (!tabsVisible) panelVisible = false;
+        updateVisibility();
+        updateTabActiveStates();
+    });
+
+    homeTitle.addEventListener('click', switchToTopMode);
+    backHomeLink.addEventListener('click', function(e) {
+        e.preventDefault();
+        switchToHomeMode();
+    });
+
+    tabsWrapper.addEventListener('wheel', function(e) {
+        e.preventDefault();
+        this.scrollLeft += e.deltaY * 0.8;
+    }, { passive: false });
+
+    switchToHomeMode();
+    applyYearStyles(1997, false);
+    createTabs();
+    renderList(1997);
+    searchClear.style.display = 'none';
+    updateTabActiveStates();
+});
+</script>
+</body>
+</html>

@@ -281,7 +281,10 @@ body { display: block; }
 
 .random-btn-wrapper {
     width: 100%;
-    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
     padding: 20px 0 30px 0;
     background: #000;
     flex-shrink: 0;
@@ -294,15 +297,35 @@ body { display: block; }
     background: transparent;
     border: none;
     box-shadow: none;
-    display: inline-block;
-    margin: 0 auto;
+    display: block;
+    flex-shrink: 0;
 }
-#random-btn-static img {
+#random-btn-static:active { transform: scale(0.94); }
+
+.music-btn-wrap {
+    position: relative;
+    width: 85px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+    display: block;
+}
+.music-btn-wrap:active { transform: scale(0.94); }
+.music-btn-wrap .music-img {
     width: 100%;
     height: auto;
     display: block;
+    transition: opacity 0.15s ease;
 }
-#random-btn-static:active { transform: scale(0.94); }
+.music-btn-wrap .music-animated {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+.music-btn-wrap.playing .music-static { opacity: 0; }
+.music-btn-wrap.playing .music-animated { opacity: 1; }
 
 .modal-static {
     position: fixed;
@@ -754,6 +777,7 @@ body { display: block; }
     .modal-box-static h2 { font-size: 20px; }
     .modal-box-static .album-name { font-size: 20px; }
     .search-container { max-width: 100%; }
+    .random-btn-wrapper { gap: 40px; }
 }
 @media (min-width: 1920px) {
     .top-container { max-width: 60%; left: 20%; }
@@ -772,6 +796,10 @@ body { display: block; }
     <div class="home-image" id="homeImage"></div>
     <div class="random-btn-wrapper">
         <img id="random-btn-static" src="Flux_Capacitor/85x100.gif" alt="Random album" title="1.21 Gigawatts">
+        <div class="music-btn-wrap" id="musicBtn" title="Play / Pause">
+            <img class="music-img music-static" src="Music/tape.jpg" alt="Music">
+            <img class="music-img music-animated" src="Music/tape.gif" alt="Music">
+        </div>
     </div>
 </div>
 
@@ -2135,7 +2163,26 @@ document.addEventListener('DOMContentLoaded', function() {
     renderList(1997);
     searchClear.style.display = 'none';
     updateTabActiveStates();
+
+    const bgMusic = document.getElementById('bgMusic');
+    const musicBtn = document.getElementById('musicBtn');
+    bgMusic.volume = 0.35;
+
+    musicBtn.addEventListener('click', function() {
+        if (bgMusic.paused) {
+            bgMusic.play().catch(function(err) { console.warn('Audio play failed:', err); });
+            musicBtn.classList.add('playing');
+        } else {
+            bgMusic.pause();
+            musicBtn.classList.remove('playing');
+        }
+    });
 });
 </script>
+
+<audio id="bgMusic" loop preload="auto">
+    <source src="Music/childhood-Instrumental.mp3" type="audio/mpeg">
+</audio>
+
 </body>
 </html>
